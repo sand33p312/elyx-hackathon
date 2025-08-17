@@ -1,0 +1,2670 @@
+[
+  {
+    "id": 1,
+    "timestamp": "2025-01-06T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Hi Rohan! Welcome to Elyx. I'm Ruby, your Concierge. I'll be your primary point of contact for logistics and scheduling. Dr. Warren, Advik, Carla, and Rachel will be reaching out shortly to introduce themselves and kick off our journey. We're excited to have you onboard!",
+    "tags": [
+      "elyx_intro",
+      "onboarding"
+    ]
+  },
+  {
+    "id": 2,
+    "timestamp": "2025-01-06T10:15:00Z",
+    "sender": "Dr. Warren",
+    "message": "Hello Rohan, I'm Dr. Warren, your Medical Strategist. My role is to oversee your clinical strategy and ensure all recommendations align with your health goals. To start, could you confirm your current blood pressure readings and any medications you're taking for it? This will help us establish a baseline.",
+    "tags": [
+      "elyx_intro",
+      "medical_strategy",
+      "data_collection"
+    ]
+  },
+  {
+    "id": 3,
+    "timestamp": "2025-01-06T10:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Hi Dr. Warren. Good to connect. My last reading was 145/92 mmHg about 2 weeks ago. I'm on Ramipril 5mg daily. I'm keen to see how we can optimize this. What's the plan for initial diagnostics?",
+    "tags": [
+      "member_query",
+      "health_status",
+      "data:self_report",
+      "metric:blood_pressure"
+    ],
+    "dataPayload": {
+      "type": "Self-Reported Health Data",
+      "bp_systolic": 145,
+      "bp_diastolic": 92,
+      "medication": "Ramipril 5mg"
+    }
+  },
+  {
+    "id": 4,
+    "timestamp": "2025-01-06T11:00:00Z",
+    "sender": "Ruby",
+    "message": "Thanks Rohan. I've scheduled your comprehensive diagnostic blood test for next Monday, Jan 13th, at the Parkway East Hospital lab. Does that time work for you? Please fast for 12 hours prior.",
+    "tags": [
+      "scheduling",
+      "diagnostic_test"
+    ]
+  },
+  {
+    "id": 5,
+    "timestamp": "2025-01-06T11:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Monday 13th works. I'm traveling to Jakarta on the 15th for a week, so results back before then would be ideal, but I understand if not. Will my wearable data integrate directly?",
+    "tags": [
+      "member_query",
+      "travel_notification"
+    ]
+  },
+  {
+    "id": 6,
+    "timestamp": "2025-01-06T14:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, Advik here, your Performance Scientist. Yes, your wearable data (Whoop, Oura, Garmin, etc.) will integrate directly. Please ensure your apps are connected via the Elyx portal. I'll be analyzing your sleep, stress, and recovery patterns to provide data-driven insights. Looking forward to seeing your baseline metrics.",
+    "tags": [
+      "elyx_intro",
+      "data_collection",
+      "wearable_data"
+    ]
+  },
+  {
+    "id": 7,
+    "timestamp": "2025-01-07T10:00:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, Carla here, your Nutritionist. I'll be guiding you on dietary strategies and supplement protocols. Once we have your bloodwork and some initial food logs, we can tailor a plan. What's your current dietary approach like?",
+    "tags": [
+      "elyx_intro",
+      "nutrition",
+      "data_collection"
+    ]
+  },
+  {
+    "id": 8,
+    "timestamp": "2025-01-07T11:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, I'm generally healthy, but I travel a lot, so consistency is an issue. I try to eat clean, but often resort to quick meals. Looking for efficient strategies. Any initial thoughts on supplements for cognitive function?",
+    "tags": [
+      "member_query",
+      "nutrition",
+      "cognitive_health",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 9,
+    "timestamp": "2025-01-07T14:00:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, Rachel here, your PT/Physiotherapist. My focus is on your exercise, mobility, and injury prevention. We'll start with an assessment of your current activity levels and preferences. Do you have any existing routines or limitations I should be aware of?",
+    "tags": [
+      "elyx_intro",
+      "exercise",
+      "physical_activity"
+    ]
+  },
+  {
+    "id": 10,
+    "timestamp": "2025-01-08T09:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, I aim for 3-4 gym sessions a week, mostly strength. Running is hit or miss. I'm often time-constrained. Need efficient routines. Also, my right shoulder gives me some grief occasionally after heavy lifts.",
+    "tags": [
+      "member_query",
+      "exercise",
+      "time_constraint",
+      "physical_limitation"
+    ]
+  },
+  {
+    "id": 11,
+    "timestamp": "2025-01-10T15:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, your initial Whoop data is coming through. Your average HRV for the past 3 days is 48ms, with recovery scores averaging 55%. Sleep duration is good at 7.5 hours, but sleep consistency could improve. We'll dive into this once we have more data and your blood results.",
+    "tags": [
+      "data:wearable",
+      "metric:hrv",
+      "metric:recovery",
+      "metric:sleep",
+      "wearable_data_review"
+    ],
+    "dataPayload": {
+      "type": "Wearable Trend Data",
+      "device": "Whoop",
+      "avg_hrv_ms": 48,
+      "avg_recovery_percent": 55,
+      "avg_sleep_hours": 7.5,
+      "sleep_consistency_issue": true
+    }
+  },
+  {
+    "id": 12,
+    "timestamp": "2025-01-13T10:00:00Z",
+    "sender": "Ruby",
+    "message": "Rohan, just confirming your blood test was completed this morning. Results typically take 3-5 business days. I'll notify you as soon as they're available and Dr. Warren will walk you through them.",
+    "tags": [
+      "diagnostic_test",
+      "update"
+    ]
+  },
+  {
+    "id": 13,
+    "timestamp": "2025-01-15T08:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Just landed in Jakarta. Will try to maintain my routine, but food options are always a challenge here. Any tips for managing jet lag and maintaining sleep consistency while traveling?",
+    "tags": [
+      "member_query",
+      "travel",
+      "jet_lag",
+      "sleep_management"
+    ]
+  },
+  {
+    "id": 14,
+    "timestamp": "2025-01-15T09:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, for jet lag, prioritize light exposure. Get morning sun exposure upon arrival and minimize bright light before bed. Try to shift meal times to local time quickly. We'll monitor your Whoop data closely for the impact.",
+    "tags": [
+      "sleep_management",
+      "travel_tips",
+      "jet_lag"
+    ]
+  },
+  {
+    "id": 15,
+    "timestamp": "2025-01-15T11:00:00Z",
+    "sender": "Carla",
+    "message": "For food in Jakarta, focus on whole foods where possible. Look for grilled proteins, steamed vegetables, and avoid overly processed snacks. Staying hydrated is key. We can discuss specific restaurant choices if you have any in mind.",
+    "tags": [
+      "nutrition",
+      "travel_tips"
+    ]
+  },
+  {
+    "id": 16,
+    "timestamp": "2025-01-17T14:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, based on your current activity and shoulder concern, here's your initial exercise plan for the next two weeks. It focuses on functional strength and includes prehab for your shoulder. It's designed to be efficient, around 45 mins per session, 4 times a week. Let me know your thoughts.",
+    "tags": [
+      "exercise_plan",
+      "initial_plan"
+    ]
+  },
+  {
+    "id": 17,
+    "timestamp": "2025-01-18T09:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, thanks for the plan. The shoulder prehab looks good. However, 4 sessions might be a stretch with my travel next week. Could we condense it to 3 sessions, maybe longer, or have 2 full body and 1 shorter mobility/core session?",
+    "tags": [
+      "member_feedback",
+      "plan_adjustment",
+      "time_constraint",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 18,
+    "timestamp": "2025-01-18T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. Let me revise that for you. I'll create a 3-session plan, with two full-body strength sessions and one focused on mobility and core, all designed to be effective within your 5-hour weekly commitment. Will send it by end of day.",
+    "tags": [
+      "plan_revision",
+      "exercise_plan"
+    ]
+  },
+  {
+    "id": 19,
+    "timestamp": "2025-01-20T16:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, your initial blood test results are in. We've noted elevated LDL cholesterol and a slightly higher fasting glucose than ideal, alongside your existing blood pressure. We also see good levels in other areas. This gives us a clear picture for our strategy.",
+    "tags": [
+      "data:blood_test",
+      "diagnostic_results",
+      "health_status"
+    ],
+    "dataPayload": {
+      "type": "Blood Test Results",
+      "date": "2025-01-13",
+      "ldl_cholesterol_mg_dl": 145,
+      "hdl_cholesterol_mg_dl": 55,
+      "triglycerides_mg_dl": 120,
+      "fasting_glucose_mg_dl": 105,
+      "hba1c_percent": 5.6,
+      "blood_pressure_systolic_mmhg": 140,
+      "blood_pressure_diastolic_mmhg": 90,
+      "c_reactive_protein_mg_l": 1.5,
+      "vitamin_d_nmol_l": 70
+    }
+  },
+  {
+    "id": 20,
+    "timestamp": "2025-01-20T17:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Dr. Warren. The elevated LDL and glucose are concerning, but not entirely surprising given my travel diet. What's the immediate action plan? Are we looking at dietary changes, medication adjustments, or both?",
+    "tags": [
+      "member_query",
+      "health_concern",
+      "action_plan"
+    ]
+  },
+  {
+    "id": 21,
+    "timestamp": "2025-01-21T09:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, based on Dr. Warren's insights, I'm drafting a nutrition plan focusing on reducing saturated fats and refined carbs to target LDL and glucose. We'll emphasize whole foods, healthy fats, and fiber. I'll send a draft by tomorrow for your review. It will include practical tips for travel.",
+    "tags": [
+      "nutrition_plan",
+      "health_strategy"
+    ]
+  },
+  {
+    "id": 22,
+    "timestamp": "2025-01-23T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, received the nutrition plan. Looks good overall. The meal prep ideas are helpful. For breakfast, instead of the suggested oatmeal, can we explore a higher protein, lower carb option? Something quick for busy mornings.",
+    "tags": [
+      "member_feedback",
+      "plan_adjustment",
+      "nutrition_plan"
+    ]
+  },
+  {
+    "id": 23,
+    "timestamp": "2025-01-23T11:30:00Z",
+    "sender": "Carla",
+    "message": "Absolutely, Rohan. For a quick, high-protein, lower-carb breakfast, consider a quick scramble with eggs and veggies, or a protein smoothie with berries and nut butter. I'll update the plan with these options. Remember to aim for consistency, even with travel.",
+    "tags": [
+      "plan_revision",
+      "nutrition_plan"
+    ]
+  },
+  {
+    "id": 24,
+    "timestamp": "2025-01-27T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, checking in on the revised exercise plan. How did the 3-session structure feel this week? Any feedback on the shoulder exercises?",
+    "tags": [
+      "exercise_plan_review",
+      "progress_check"
+    ]
+  },
+  {
+    "id": 25,
+    "timestamp": "2025-01-27T10:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, the 3-session plan was much more manageable. The shoulder felt better, less strain. I'm traveling to London next week. Can we integrate some hotel gym or bodyweight options for that period?",
+    "tags": [
+      "member_feedback",
+      "travel_impact",
+      "exercise_plan"
+    ]
+  },
+  {
+    "id": 26,
+    "timestamp": "2025-01-27T11:30:00Z",
+    "sender": "Rachel",
+    "message": "Excellent to hear about the shoulder! Yes, I'll prepare an updated exercise plan for the next two weeks, incorporating hotel gym alternatives and effective bodyweight options for your London trip. I'll send it by tomorrow.",
+    "tags": [
+      "exercise_plan_update",
+      "plan_revision",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 27,
+    "timestamp": "2025-01-29T15:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, reviewing your Whoop data for the past week: your average recovery is up to 68%, and HRV is at 52ms. Sleep consistency improved slightly. Your strain score indicates good activity levels. Looks like the initial adjustments are having a positive impact. Keep it up!",
+    "tags": [
+      "data:wearable",
+      "progress_report",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:sleep",
+      "wearable_data_review"
+    ],
+    "dataPayload": {
+      "type": "Wearable Weekly Summary",
+      "device": "Whoop",
+      "avg_recovery_percent": 68,
+      "avg_hrv_ms": 52,
+      "sleep_consistency_improved": true,
+      "avg_strain_score": 12.5
+    }
+  },
+  {
+    "id": 28,
+    "timestamp": "2025-01-31T16:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, Neel here, your Concierge Lead. Just wanted to check in personally as we wrap up Month 1. How are you feeling about the journey so far? Any overarching feedback or areas where we can improve our support?",
+    "tags": [
+      "elyx_review",
+      "concierge_lead"
+    ]
+  },
+  {
+    "id": 29,
+    "timestamp": "2025-01-31T16:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Neel, thanks for checking in. Overall, I'm impressed with the team's responsiveness and data-driven approach. The plan adjustments for travel and my schedule have been crucial. I'm feeling more aware of my health metrics. Looking forward to seeing the impact on my next blood test.",
+    "tags": [
+      "member_feedback",
+      "progress_update"
+    ]
+  },
+  {
+    "id": 30,
+    "timestamp": "2025-03-01T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Good morning, Rohan! Welcome to Month 2 of your Elyx journey. Hope you had a restful weekend. We're ready to build on the great progress from Month 1.",
+    "tags": [
+      "elyx_check-in",
+      "concierge"
+    ]
+  },
+  {
+    "id": 31,
+    "timestamp": "2025-03-01T10:30:00Z",
+    "sender": "Advik",
+    "message": "Rohan, reviewing your Whoop data for the first few days of March: your average recovery is holding steady at 72%, and HRV is at 55ms. Sleep consistency is excellent, 90% in zone. Your strain score indicates consistent activity levels. Great start to the month!",
+    "tags": [
+      "elyx_report",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:sleep",
+      "progress"
+    ],
+    "dataPayload": {
+      "type": "Wearable Weekly Summary",
+      "period": "2025-02-26 to 2025-03-01",
+      "recovery_score_avg": 72,
+      "hrv_avg_ms": 55,
+      "sleep_consistency_pct": 90,
+      "strain_score_avg": 12.5
+    }
+  },
+  {
+    "id": 32,
+    "timestamp": "2025-03-01T14:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Advik. Good to see the numbers. My energy feels a bit higher too. Is there a specific HRV target we're aiming for long-term, or just continued improvement?",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:hrv"
+    ]
+  },
+  {
+    "id": 33,
+    "timestamp": "2025-03-01T16:00:00Z",
+    "sender": "Advik",
+    "message": "Great question, Rohan. For now, the focus is on maintaining consistency and seeing gradual improvement. We'll correlate these trends with your blood work in Month 3 to establish more precise long-term targets aligned with your goals.",
+    "tags": [
+      "elyx_response",
+      "data:wearable",
+      "metric:hrv",
+      "strategy"
+    ]
+  },
+  {
+    "id": 34,
+    "timestamp": "2025-03-03T11:00:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, checking in on your nutrition for the week. Are you finding the meal suggestions easy to incorporate, especially with your work schedule? Any specific challenges or wins to share?",
+    "tags": [
+      "elyx_check-in",
+      "nutrition"
+    ]
+  },
+  {
+    "id": 35,
+    "timestamp": "2025-03-03T15:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, mostly good. The lunch options have been a bit challenging with client meetings. I've resorted to more restaurant meals than planned. How do we account for that without derailing progress too much?",
+    "tags": [
+      "member_query",
+      "nutrition",
+      "adherence_challenge"
+    ]
+  },
+  {
+    "id": 36,
+    "timestamp": "2025-03-04T09:45:00Z",
+    "sender": "Carla",
+    "message": "Understood, Rohan. We can definitely adapt. Let's focus on strategic choices when dining out. I'll send you a brief guide on 'Smart Restaurant Choices' to help navigate menus for your goals. We'll make it work!",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 37,
+    "timestamp": "2025-03-05T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, time for our bi-weekly exercise plan update! Based on your progress and feedback, I've designed a new strength and mobility routine. It's designed for 4 sessions this week, approximately 45 mins each. I'll send the details shortly. How does that sound?",
+    "tags": [
+      "elyx_plan",
+      "exercise",
+      "plan_update"
+    ]
+  },
+  {
+    "id": 38,
+    "timestamp": "2025-03-05T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, 4 sessions sounds good, but can we make two of them slightly shorter, say 30 mins, and more bodyweight focused? I have a couple of late-night calls this week and might struggle with 45 mins for all sessions.",
+    "tags": [
+      "member_request",
+      "exercise",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 39,
+    "timestamp": "2025-03-06T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Absolutely, Rohan. Efficiency is key! I've tweaked the plan: 2 x 45-min gym sessions and 2 x 30-min bodyweight/mobility sessions you can do anywhere. Details updated in your portal.",
+    "tags": [
+      "elyx_response",
+      "exercise",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 40,
+    "timestamp": "2025-03-08T08:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Team, quick heads-up: I'll be travelling to Jakarta for a week starting tomorrow for a new client pitch. Will be back on the 16th. How do we best maintain the plan during this period?",
+    "tags": [
+      "member_update",
+      "travel",
+      "logistics"
+    ]
+  },
+  {
+    "id": 41,
+    "timestamp": "2025-03-08T10:00:00Z",
+    "sender": "Ruby",
+    "message": "Thanks for the heads-up, Rohan. We'll coordinate with the team to provide travel-friendly adjustments. Carla and Rachel will send you specific guidance for nutrition and exercise on the go. Advik will keep an eye on your data.",
+    "tags": [
+      "elyx_response",
+      "concierge",
+      "travel"
+    ]
+  },
+  {
+    "id": 42,
+    "timestamp": "2025-03-09T11:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for Jakarta, focus on hydration and lean protein. Try to choose grilled options, and be mindful of portion sizes. I've sent you a quick guide with local food recommendations that fit your plan. Enjoy the trip!",
+    "tags": [
+      "elyx_guidance",
+      "nutrition",
+      "travel"
+    ]
+  },
+  {
+    "id": 43,
+    "timestamp": "2025-03-09T11:30:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, for your Jakarta trip, I've swapped out the gym sessions for a 20-min hotel room bodyweight circuit and a 30-min brisk walk/jog routine. Focus on consistency over intensity. Stay active!",
+    "tags": [
+      "elyx_guidance",
+      "exercise",
+      "travel"
+    ]
+  },
+  {
+    "id": 44,
+    "timestamp": "2025-03-12T17:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Jakarta update: Pitch went well, but sleep has been erratic with the schedule. Feeling a bit drained. Managing to stick to the walking and some bodyweight, but diet is a challenge.",
+    "tags": [
+      "member_update",
+      "travel",
+      "adherence_challenge",
+      "data:self-report"
+    ]
+  },
+  {
+    "id": 45,
+    "timestamp": "2025-03-13T09:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, I've noted the sleep disruption. Your Whoop data from Jakarta shows average recovery at 52% and HRV at 48ms, both lower than pre-travel. Sleep consistency dropped to 65%. This is expected with travel strain. Focus on recovery upon return. We'll re-assess next week.",
+    "tags": [
+      "elyx_report",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:sleep",
+      "travel_impact"
+    ],
+    "dataPayload": {
+      "type": "Wearable Travel Summary",
+      "period": "2025-03-09 to 2025-03-12",
+      "recovery_score_avg": 52,
+      "hrv_avg_ms": 48,
+      "sleep_consistency_pct": 65,
+      "strain_score_avg": 14.1
+    }
+  },
+  {
+    "id": 46,
+    "timestamp": "2025-03-17T10:00:00Z",
+    "sender": "Advik",
+    "message": "Welcome back, Rohan! Your Whoop data since returning shows a good rebound: recovery is up to 75% and HRV is 58ms. Sleep consistency is back to 88%. Excellent work prioritizing recovery post-travel.",
+    "tags": [
+      "elyx_report",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:sleep",
+      "progress"
+    ],
+    "dataPayload": {
+      "type": "Wearable Post-Travel Summary",
+      "period": "2025-03-13 to 2025-03-16",
+      "recovery_score_avg": 75,
+      "hrv_avg_ms": 58,
+      "sleep_consistency_pct": 88,
+      "strain_score_avg": 11.8
+    }
+  },
+  {
+    "id": 47,
+    "timestamp": "2025-03-17T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "That's encouraging, Advik. I definitely feel better. What's the best way to accelerate the return to baseline after travel? Any specific nutrition or recovery methods I should prioritize?",
+    "tags": [
+      "member_query",
+      "recovery",
+      "travel"
+    ]
+  },
+  {
+    "id": 48,
+    "timestamp": "2025-03-18T10:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for post-travel recovery, focus on nutrient-dense meals, especially those rich in antioxidants, and ensure consistent hydration. Limiting processed foods and excess caffeine for a few days can also help. I'll send some specific recipes.",
+    "tags": [
+      "elyx_guidance",
+      "nutrition",
+      "recovery"
+    ]
+  },
+  {
+    "id": 49,
+    "timestamp": "2025-03-19T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, new bi-weekly exercise plan ready! It focuses on rebuilding consistency and strength post-travel. We're back to 3 strength sessions and 2 active recovery/mobility sessions. Details in your portal. Let me know if any adjustments are needed.",
+    "tags": [
+      "elyx_plan",
+      "exercise",
+      "plan_update"
+    ]
+  },
+  {
+    "id": 50,
+    "timestamp": "2025-03-19T15:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, looks good. Can we swap one of the active recovery sessions for a longer walk on Sunday? I prefer getting outdoors when possible on weekends.",
+    "tags": [
+      "member_request",
+      "exercise",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 51,
+    "timestamp": "2025-03-20T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Consider it done, Rohan! A long walk on Sunday is a fantastic idea for active recovery and mental well-being. Plan updated.",
+    "tags": [
+      "elyx_response",
+      "exercise",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 52,
+    "timestamp": "2025-03-22T11:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, Dr. Warren here. As we approach the end of Month 2, I wanted to touch base regarding your upcoming full diagnostic blood test. It's scheduled for early Month 3. This will give us a crucial baseline to measure the impact of our interventions. Any questions on what to expect or specific markers you're curious about?",
+    "tags": [
+      "elyx_check-in",
+      "medical_strategy",
+      "blood_test"
+    ]
+  },
+  {
+    "id": 53,
+    "timestamp": "2025-03-22T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Dr. Warren, thanks for the heads-up. I'm keen to see the numbers, especially around cholesterol and inflammatory markers given my family history. Also, curious to see if my blood pressure readings have shown any improvement. Ruby, please confirm the exact date and time for the blood draw.",
+    "tags": [
+      "member_query",
+      "medical_strategy",
+      "blood_test",
+      "metric:cholesterol",
+      "metric:inflammation",
+      "metric:blood_pressure"
+    ]
+  },
+  {
+    "id": 54,
+    "timestamp": "2025-03-24T09:30:00Z",
+    "sender": "Ruby",
+    "message": "Rohan, your blood test is confirmed for 2025-04-03 at 08:00 AM at the designated lab. I've sent the details and prep instructions to your email. Please let me know if this time works for you.",
+    "tags": [
+      "elyx_logistics",
+      "blood_test",
+      "scheduling"
+    ]
+  },
+  {
+    "id": 55,
+    "timestamp": "2025-03-24T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Perfect, Ruby. That time works. Thanks.",
+    "tags": [
+      "member_confirmation",
+      "logistics"
+    ]
+  },
+  {
+    "id": 56,
+    "timestamp": "2025-03-26T14:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, Neel here. As we close out Month 2, I wanted to personally check in. How are you feeling about the journey's momentum? Any overall reflections or areas where we can refine our support as you head into Month 3 and the diagnostic tests?",
+    "tags": [
+      "elyx_check-in",
+      "concierge_lead",
+      "strategic_review"
+    ]
+  },
+  {
+    "id": 57,
+    "timestamp": "2025-03-26T16:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Neel, the momentum feels good. The team's responsiveness, especially with travel and schedule adjustments, has been excellent. I'm seeing consistent improvements in my Whoop metrics, which is motivating. The main challenge remains balancing the plan with unpredictable work demands, but the flexibility helps. Looking forward to the blood test results to validate the effort.",
+    "tags": [
+      "member_feedback",
+      "progress",
+      "adherence_challenge",
+      "data:wearable"
+    ]
+  },
+  {
+    "id": 58,
+    "timestamp": "2025-03-04T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Hi Rohan, hope you had a good weekend. Following up on Neel's check-in, we're ready to schedule your Month 3 diagnostic blood test. Would next Tuesday, March 11th, at 8:30 AM work for you at the clinic near your office?",
+    "tags": [
+      "elyx_initiation",
+      "logistics",
+      "diagnostic_test"
+    ]
+  },
+  {
+    "id": 59,
+    "timestamp": "2025-03-04T10:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Morning Ruby. Tuesday 11th is tight, I have an early call. Can we push it to Wednesday 12th at the same time? Or later on Tuesday, say 11 AM?",
+    "tags": [
+      "member_query",
+      "logistics",
+      "schedule_change"
+    ]
+  },
+  {
+    "id": 60,
+    "timestamp": "2025-03-04T10:45:00Z",
+    "sender": "Ruby",
+    "message": "Got it, Rohan. Wednesday 12th at 8:30 AM is confirmed for your blood test. I'll send over the fasting instructions shortly. Please remember to fast for 10-12 hours prior.",
+    "tags": [
+      "elyx_response",
+      "logistics",
+      "diagnostic_test"
+    ]
+  },
+  {
+    "id": 61,
+    "timestamp": "2025-03-05T13:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Advik, my Whoop recovery has been consistently in the low 40s this week, even with 7+ hours of sleep. My HRV is also down. Is this an anomaly or something to look into? Strain hasn't been unusually high.",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "performance"
+    ]
+  },
+  {
+    "id": 62,
+    "timestamp": "2025-03-05T14:05:00Z",
+    "sender": "Advik",
+    "message": "Thanks for flagging, Rohan. Looking at your recent data, your average HRV for the last 7 days is 38ms, down from 45ms last month. Recovery scores are indeed lower, averaging 42%. Your respiratory rate has also slightly increased from 14.5 to 15.2 breaths/min. This could indicate elevated stress, or perhaps a minor immune response brewing. Are you feeling any symptoms or increased work pressure?",
+    "tags": [
+      "elyx_response",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:respiratory_rate",
+      "performance"
+    ],
+    "dataPayload": {
+      "type": "Wearable Trends",
+      "avg_hrv_7_days_ms": 38,
+      "avg_hrv_prev_month_ms": 45,
+      "avg_recovery_7_days_pct": 42,
+      "avg_respiratory_rate_7_days_bpm": 15.2,
+      "avg_respiratory_rate_prev_month_bpm": 14.5
+    }
+  },
+  {
+    "id": 63,
+    "timestamp": "2025-03-06T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Morning Rohan, your updated exercise plan for the next two weeks is attached. We're focusing on strength endurance with some HIIT elements to boost cardiovascular health. Let me know your thoughts!",
+    "tags": [
+      "elyx_initiation",
+      "exercise_plan",
+      "cardiovascular_health"
+    ]
+  },
+  {
+    "id": 64,
+    "timestamp": "2025-03-06T11:20:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, thanks. The HIIT looks good, but I'm traveling to Jakarta next week for 4 days. Can we swap out the gym-based strength sessions for bodyweight alternatives or hotel gym options for that period? I won't have access to much equipment.",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "travel_impact",
+      "schedule_change"
+    ]
+  },
+  {
+    "id": 65,
+    "timestamp": "2025-03-06T13:00:00Z",
+    "sender": "Rachel",
+    "message": "Absolutely, Rohan. Good call on the travel. I'll revise the plan to include bodyweight circuits and hotel gym alternatives for your Jakarta trip. I'll send the updated version by end of day.",
+    "tags": [
+      "elyx_response",
+      "exercise_plan",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 66,
+    "timestamp": "2025-03-11T07:00:00Z",
+    "sender": "Ruby",
+    "message": "Gentle reminder for your diagnostic blood test tomorrow, Rohan, Wednesday March 12th, 8:30 AM. Remember to fast!",
+    "tags": [
+      "elyx_initiation",
+      "logistics",
+      "diagnostic_test"
+    ]
+  },
+  {
+    "id": 67,
+    "timestamp": "2025-03-12T09:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Blood test completed. Smooth process. Thanks, Ruby.",
+    "tags": [
+      "member_update",
+      "diagnostic_test"
+    ]
+  },
+  {
+    "id": 68,
+    "timestamp": "2025-03-14T16:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, I'm heading to Jakarta for 4 days next Monday. Any specific dietary advice for managing meals on the go, especially with the high blood pressure goal? I'm worried about finding healthy options.",
+    "tags": [
+      "member_query",
+      "nutrition",
+      "travel_impact",
+      "chronic_condition"
+    ]
+  },
+  {
+    "id": 69,
+    "timestamp": "2025-03-15T09:30:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, great question. For Jakarta, focus on lean proteins and fresh vegetables. Avoid excessive sauces or fried foods often found in local eateries, as they tend to be high in sodium. Opt for grilled or steamed dishes. Pack some healthy snacks like nuts or protein bars to avoid unhealthy impulse buys. We can review some specific restaurant types if you have any in mind.",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "travel_impact",
+      "chronic_condition"
+    ]
+  },
+  {
+    "id": 70,
+    "timestamp": "2025-03-18T14:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, your Month 3 diagnostic blood test results are in. Overall, we're seeing some good progress, especially with your lipid profile. Your LDL cholesterol is down to 2.4 mmol/L (from 2.8), and your HDL is up to 1.3 mmol/L (from 1.1). However, your hs-CRP (a key inflammation marker) is slightly elevated at 2.5 mg/L (prev. 1.8), and we need to keep an eye on your fasting glucose, which is at 5.8 mmol/L. Your blood pressure medication seems to be working well, but we'll discuss the inflammation and glucose in more detail.",
+    "tags": [
+      "elyx_initiation",
+      "diagnostic_test_results",
+      "medical_strategy",
+      "data:blood_test",
+      "chronic_condition"
+    ],
+    "dataPayload": {
+      "type": "Blood Test Results Summary",
+      "test_date": "2025-03-12",
+      "markers": [
+        {
+          "name": "LDL Cholesterol",
+          "value": 2.4,
+          "unit": "mmol/L",
+          "previous_value": 2.8
+        },
+        {
+          "name": "HDL Cholesterol",
+          "value": 1.3,
+          "unit": "mmol/L",
+          "previous_value": 1.1
+        },
+        {
+          "name": "hs-CRP",
+          "value": 2.5,
+          "unit": "mg/L",
+          "previous_value": 1.8
+        },
+        {
+          "name": "Fasting Glucose",
+          "value": 5.8,
+          "unit": "mmol/L",
+          "previous_value": 5.4
+        }
+      ]
+    }
+  },
+  {
+    "id": 71,
+    "timestamp": "2025-03-18T15:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Good to see the cholesterol moving in the right direction. The elevated hs-CRP and glucose are a bit concerning though. What's driving the inflammation? Is it related to the lower Whoop recovery Advik noted last week? And what's the plan for the glucose? I've been trying to watch my carb intake.",
+    "tags": [
+      "member_query",
+      "diagnostic_test_results",
+      "data_correlation",
+      "chronic_condition"
+    ]
+  },
+  {
+    "id": 72,
+    "timestamp": "2025-03-19T09:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, regarding the fasting glucose and hs-CRP. While your carb intake is generally good, we might need to look at the *type* of carbohydrates and timing, especially around your travel. For hs-CRP, we can integrate more anti-inflammatory foods like omega-3 rich fish, berries, and leafy greens. I'll propose some specific dietary adjustments.",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "diagnostic_test_results",
+      "inflammation",
+      "glucose_management"
+    ]
+  },
+  {
+    "id": 73,
+    "timestamp": "2025-03-19T10:15:00Z",
+    "sender": "Advik",
+    "message": "Rohan, to follow up on your question about hs-CRP and Whoop recovery: there's definitely a correlation. Elevated hs-CRP suggests systemic inflammation, which can directly impact your recovery metrics. Your recent lower HRV and recovery scores could be a reflection of this internal state. We'll monitor this closely and see if the new dietary and stress management strategies improve both.",
+    "tags": [
+      "elyx_response",
+      "data_correlation",
+      "wearable_data",
+      "blood_test_results",
+      "inflammation"
+    ]
+  },
+  {
+    "id": 74,
+    "timestamp": "2025-03-21T11:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Building on the blood test insights, Rohan, we propose a refined strategy for the next month: 1) Focus on anti-inflammatory diet (Carla to detail), 2) Incorporate more active recovery and stress reduction techniques (Advik to advise), 3) Continue with moderate intensity cardio and strength (Rachel to adapt). We'll also consider a slight adjustment to your blood pressure medication if the inflammation persists. How does this initial framework sound?",
+    "tags": [
+      "elyx_initiation",
+      "medical_strategy",
+      "plan_update",
+      "chronic_condition",
+      "inflammation"
+    ]
+  },
+  {
+    "id": 75,
+    "timestamp": "2025-03-21T14:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Dr. Warren, the framework sounds logical. I'm keen on the anti-inflammatory diet, and active recovery makes sense. For stress reduction, can we focus on practical, time-efficient techniques I can do on the go? Meditating for 30 mins isn't feasible. Also, I'd prefer to exhaust lifestyle changes before adjusting medication for BP, if possible.",
+    "tags": [
+      "member_query",
+      "plan_review",
+      "stress_management",
+      "chronic_condition",
+      "schedule_change"
+    ]
+  },
+  {
+    "id": 76,
+    "timestamp": "2025-03-22T10:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, absolutely. We'll focus on micro-breaks, targeted breathing exercises, and short mindfulness practices that fit into your busy schedule. I'll send over some resources next week. These can be done in 2-5 minute bursts.",
+    "tags": [
+      "elyx_response",
+      "stress_management",
+      "cognitive_function"
+    ]
+  },
+  {
+    "id": 77,
+    "timestamp": "2025-03-25T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, new exercise plan for the next two weeks is ready. It integrates more active recovery elements and maintains cardiovascular focus, with options for travel. Let me know if any tweaks are needed.",
+    "tags": [
+      "elyx_initiation",
+      "exercise_plan",
+      "active_recovery",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 78,
+    "timestamp": "2025-03-25T11:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, the new plan looks solid. Just one minor thing: the morning mobility routine is 15 mins. Can we condense it to 8-10 mins? My mornings are incredibly packed before travel.",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "schedule_change",
+      "time_constraint"
+    ]
+  },
+  {
+    "id": 79,
+    "timestamp": "2025-03-25T13:00:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. I'll optimize the mobility routine for 8-10 minutes, focusing on the most impactful movements. Will send the revised version shortly.",
+    "tags": [
+      "elyx_response",
+      "exercise_plan",
+      "time_constraint"
+    ]
+  },
+  {
+    "id": 80,
+    "timestamp": "2025-03-28T16:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, Neel here. As we wrap up Month 3, how are you feeling about the progress, especially with the diagnostic test insights? Any specific areas you'd like us to focus on more in Month 4, particularly concerning the inflammation and glucose markers?",
+    "tags": [
+      "elyx_initiation",
+      "month_review",
+      "progress_check"
+    ]
+  },
+  {
+    "id": 81,
+    "timestamp": "2025-03-29T09:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Neel, Month 3 has been insightful, especially with the blood test results. It's good to have concrete data points. The team's adjustments based on the inflammation and glucose markers feel proactive. I'm finding the travel planning support invaluable. The main challenge is still finding consistent time for the stress reduction techniques, but I appreciate the shorter suggestions. Looking forward to seeing improvements in hs-CRP and glucose next quarter. Overall, good momentum.",
+    "tags": [
+      "member_reflection",
+      "progress_review",
+      "diagnostic_test_results",
+      "time_constraint",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 82,
+    "timestamp": "2025-04-01T09:05:00Z",
+    "sender": "Ruby",
+    "message": "Good morning, Rohan! Welcome to Month 4. We're excited to continue building on the great progress from Month 3. How are you feeling today?",
+    "tags": [
+      "concierge",
+      "check-in"
+    ]
+  },
+  {
+    "id": 83,
+    "timestamp": "2025-04-01T09:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Morning, Ruby. Feeling quite good, thank you. The adjustments for glucose and inflammation seem to be working. Still grappling a bit with consistent stress reduction, but overall, positive.",
+    "tags": [
+      "member_update",
+      "progress"
+    ]
+  },
+  {
+    "id": 84,
+    "timestamp": "2025-04-02T10:15:00Z",
+    "sender": "Advik",
+    "message": "Rohan, good to hear. I've reviewed your latest wearable data. Your sleep consistency has improved significantly this past week, averaging 7.5 hours per night. HRV is stable at 62ms, and recovery scores are consistently above 70%.",
+    "tags": [
+      "performance_science",
+      "data:wearable",
+      "metric:sleep",
+      "metric:hrv"
+    ],
+    "dataPayload": {
+      "type": "Wearable Weekly Summary",
+      "avg_sleep_hours": 7.5,
+      "avg_hrv_ms": 62,
+      "avg_recovery_score": 73
+    }
+  },
+  {
+    "id": 85,
+    "timestamp": "2025-04-03T11:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, here's your updated exercise plan for the next two weeks. We're increasing the intensity slightly and focusing on compound movements to build on your strength. Let me know your thoughts.",
+    "tags": [
+      "exercise_plan",
+      "update"
+    ]
+  },
+  {
+    "id": 86,
+    "timestamp": "2025-04-03T14:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Rachel. This looks promising. However, I'm traveling to London next week for 5 days. Can we modify the Wednesday session to be bodyweight-only for a hotel gym, and perhaps shorten the Friday cardio as I'll be flying?",
+    "tags": [
+      "member_query",
+      "plan_adjustment",
+      "travel"
+    ]
+  },
+  {
+    "id": 87,
+    "timestamp": "2025-04-03T15:30:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. I'll make those adjustments right away. I'll send a revised version focusing on efficient, travel-friendly options for those days. The rest of the week remains as planned.",
+    "tags": [
+      "exercise_plan",
+      "adjustment_confirmed"
+    ]
+  },
+  {
+    "id": 88,
+    "timestamp": "2025-04-04T09:10:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for your London trip, I've put together a brief guide on managing glucose spikes during business dinners. It focuses on strategic food choices and timing. I'll send it over. Are you still consistently wearing your CGM?",
+    "tags": [
+      "nutrition",
+      "travel_support",
+      "cgm"
+    ]
+  },
+  {
+    "id": 89,
+    "timestamp": "2025-04-04T11:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Yes, Carla, CGM is on. Thanks for the guide, that's very helpful. I'll try to stick to it. Will update you from London.",
+    "tags": [
+      "member_update",
+      "adherence"
+    ]
+  },
+  {
+    "id": 90,
+    "timestamp": "2025-04-08T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Just landed in London. Bit of jet lag. My Whoop recovery is 45% today, and HRV dropped to 48ms. Is this normal with travel?",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv"
+    ]
+  },
+  {
+    "id": 91,
+    "timestamp": "2025-04-08T16:15:00Z",
+    "sender": "Advik",
+    "message": "Rohan, yes, a dip in recovery and HRV is very common with international travel and time zone shifts. Your body is adapting. Focus on hydration, light exercise, and try to get some natural light exposure. We'll monitor.",
+    "tags": [
+      "performance_science",
+      "travel_impact",
+      "data_interpretation"
+    ]
+  },
+  {
+    "id": 92,
+    "timestamp": "2025-04-10T10:30:00Z",
+    "sender": "Carla",
+    "message": "Rohan, reviewing your CGM data from the last 48 hours in London. We're seeing a slight increase in post-meal glucose spikes, particularly after your evening meals. Average glucose is up to 105mg/dL. Are the business dinners proving challenging?",
+    "tags": [
+      "nutrition",
+      "data:cgm",
+      "metric:glucose_spike"
+    ],
+    "dataPayload": {
+      "type": "CGM Daily Summary",
+      "avg_glucose_mg_dl": 105,
+      "max_spike_mg_dl": 180,
+      "time_in_range_percent": 75
+    }
+  },
+  {
+    "id": 93,
+    "timestamp": "2025-04-10T13:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "They are, Carla. Richer food than usual, and less control over choices. My blood pressure this morning was 138/86. Feeling a bit more stressed.",
+    "tags": [
+      "member_update",
+      "challenge",
+      "data:health_metric",
+      "metric:blood_pressure"
+    ],
+    "dataPayload": {
+      "type": "Blood Pressure Reading",
+      "systolic": 138,
+      "diastolic": 86
+    }
+  },
+  {
+    "id": 94,
+    "timestamp": "2025-04-10T15:45:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, the elevated BP is likely a transient response to travel stress and dietary changes. Ensure consistent medication intake. Focus on managing stress through the techniques we discussed, even brief moments. We'll reassess upon your return.",
+    "tags": [
+      "medical_strategy",
+      "advice",
+      "stress_management"
+    ]
+  },
+  {
+    "id": 95,
+    "timestamp": "2025-04-15T09:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Back in Singapore and feeling much better. Recovery is back up to 80% and HRV at 60ms. Ready to get back into the routine. Rachel, new exercise plan for the next two weeks?",
+    "tags": [
+      "member_update",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv"
+    ]
+  },
+  {
+    "id": 96,
+    "timestamp": "2025-04-15T11:30:00Z",
+    "sender": "Rachel",
+    "message": "Welcome back, Rohan! Yes, just sent it. This plan integrates more dynamic stretches and focuses on core stability, building on your improved mobility.",
+    "tags": [
+      "exercise_plan",
+      "update"
+    ]
+  },
+  {
+    "id": 97,
+    "timestamp": "2025-04-17T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, this new plan looks excellent, no changes needed. Advik, I'm still struggling to consistently apply the stress reduction techniques. The 10-minute meditations feel like another item on the to-do list. Any alternative approaches?",
+    "tags": [
+      "member_query",
+      "stress_management",
+      "adherence_challenge"
+    ]
+  },
+  {
+    "id": 98,
+    "timestamp": "2025-04-17T16:20:00Z",
+    "sender": "Advik",
+    "message": "Rohan, understood. Let's pivot. Instead of formal meditation, let's try 'micro-breaks'. Set a reminder to take 2-3 deep breaths before each meeting, or a 5-minute walk around the office every few hours. Your Whoop strain data indicates consistent high strain during work hours, so breaking that cycle is key. We can adapt this to your schedule.",
+    "tags": [
+      "performance_science",
+      "stress_management",
+      "data:wearable",
+      "metric:strain"
+    ]
+  },
+  {
+    "id": 99,
+    "timestamp": "2025-04-22T09:45:00Z",
+    "sender": "Carla",
+    "message": "Rohan, fantastic news on your CGM data since returning! Your average glucose is now down to 92mg/dL, and time in range is consistently above 90%. Your post-meal spikes are minimal. This is excellent progress on glucose management.",
+    "tags": [
+      "nutrition",
+      "data:cgm",
+      "metric:glucose",
+      "progress"
+    ],
+    "dataPayload": {
+      "type": "CGM Weekly Summary",
+      "avg_glucose_mg_dl": 92,
+      "max_spike_mg_dl": 145,
+      "time_in_range_percent": 91
+    }
+  },
+  {
+    "id": 100,
+    "timestamp": "2025-04-23T11:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, I've reviewed your latest blood pressure readings, and they've returned to your baseline (averaging 128/80 mmHg). Coupled with Carla's glucose report, we're seeing very positive trends. Your proactive approach post-travel is commendable.",
+    "tags": [
+      "medical_strategy",
+      "progress",
+      "data:health_metric",
+      "metric:blood_pressure"
+    ],
+    "dataPayload": {
+      "type": "Blood Pressure Weekly Average",
+      "systolic": 128,
+      "diastolic": 80
+    }
+  },
+  {
+    "id": 101,
+    "timestamp": "2025-04-24T10:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "That's excellent news, Dr. Warren and Carla! Very encouraging to see the numbers align with how I'm feeling. The travel support really helped. Still need to fully integrate the stress reduction, but the micro-breaks sound promising. Overall, a productive Month 4.",
+    "tags": [
+      "member_feedback",
+      "progress_review"
+    ]
+  },
+  {
+    "id": 102,
+    "timestamp": "2025-04-25T14:30:00Z",
+    "sender": "Neel",
+    "message": "Rohan, great to hear your positive reflections on Month 4. The progress on glucose and managing travel impact is significant. We'll continue to refine the stress strategies with Advik. Ruby will be in touch to schedule your Month 5 check-in. Well done!",
+    "tags": [
+      "concierge_lead",
+      "month_review",
+      "next_steps"
+    ]
+  },
+  {
+    "id": 103,
+    "timestamp": "2025-05-01T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Hi Rohan, hope you had a good start to the week! Following up on Dr. Warren's note, I'd like to schedule your Month 5 check-in. What days work best for you next week?",
+    "tags": [
+      "elyx_initiation",
+      "logistics",
+      "scheduling"
+    ]
+  },
+  {
+    "id": 104,
+    "timestamp": "2025-05-01T10:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Morning Ruby. Next week is tight, flying to Seoul on Wednesday for 5 days. Could we do Monday morning, or perhaps a quick virtual check-in on Tuesday before I leave? Or even the following Monday when I'm back?",
+    "tags": [
+      "member_query",
+      "logistics",
+      "travel"
+    ]
+  },
+  {
+    "id": 105,
+    "timestamp": "2025-05-01T10:30:00Z",
+    "sender": "Ruby",
+    "message": "Understood, Rohan. Let's aim for Monday, May 6th at 9 AM SGT for a 30-min virtual check-in with Dr. Warren, Advik, and Carla. I'll send the calendar invite shortly. We can touch base briefly on Tuesday if needed.",
+    "tags": [
+      "elyx_response",
+      "logistics",
+      "scheduling"
+    ]
+  },
+  {
+    "id": 106,
+    "timestamp": "2025-05-02T11:00:00Z",
+    "sender": "Advik",
+    "message": "Hi Rohan, just checking in on your stress scores and sleep quality from the past few days. Your average nightly recovery has been 68% and HRV 48ms. Are the micro-breaks helping with the perceived stress? Your sleep consistency is still hovering around 72%.",
+    "tags": [
+      "elyx_initiation",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv",
+      "metric:sleep_consistency"
+    ],
+    "dataPayload": {
+      "type": "Wearable Weekly Summary",
+      "average_recovery_score": 68,
+      "average_hrv": 48,
+      "sleep_consistency_percent": 72
+    }
+  },
+  {
+    "id": 107,
+    "timestamp": "2025-05-02T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Advik, thanks for the update. The micro-breaks are helping slightly, I do feel less 'wired' after them. But my deep sleep is still low, averaging 15% of total sleep. Any specific strategies for improving that, especially before travel? Also, my 'strain' metric from yesterday was 16.5, a bit high for a non-workout day.",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:deep_sleep",
+      "metric:strain"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "deep_sleep_percent": 15,
+      "strain_score": 16.5
+    }
+  },
+  {
+    "id": 108,
+    "timestamp": "2025-05-02T15:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, good observation on deep sleep. Let's try incorporating 10 minutes of guided meditation or diaphragmatic breathing before bed, starting tonight. For the high strain, ensure you're hydrating well and getting enough protein. We'll review your sleep architecture in our Monday call.",
+    "tags": [
+      "elyx_response",
+      "advice",
+      "sleep_strategy"
+    ]
+  },
+  {
+    "id": 109,
+    "timestamp": "2025-05-03T10:00:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, reviewing your CGM data from the last week. Your average glucose variability is 18%, which is excellent, and your Time In Range (TIR) 70-140 mg/dL is at 92%. Great job! Have you managed to integrate the suggested complex carbs more consistently?",
+    "tags": [
+      "elyx_initiation",
+      "data:cgm",
+      "metric:glucose_variability",
+      "metric:time_in_range"
+    ],
+    "dataPayload": {
+      "type": "CGM Weekly Summary",
+      "glucose_variability_percent": 18,
+      "time_in_range_percent": 92
+    }
+  },
+  {
+    "id": 110,
+    "timestamp": "2025-05-03T11:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, that's encouraging on the glucose. I've been more mindful with the complex carbs, especially breakfast. Still find lunch challenging when I'm out for client meetings. Any quick, healthy options you'd recommend for Seoul next week? I'm worried about maintaining this while traveling.",
+    "tags": [
+      "member_query",
+      "diet",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 111,
+    "timestamp": "2025-05-03T12:00:00Z",
+    "sender": "Carla",
+    "message": "Absolutely, Rohan. For Seoul, focus on grilled meats/fish with plenty of vegetables, bibimbap (ask for less rice or brown rice), and avoid fried dishes. Pack some nuts/seeds for healthy snacks. We can do a quick check-in while you're there if needed.",
+    "tags": [
+      "elyx_response",
+      "diet",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 112,
+    "timestamp": "2025-05-06T09:30:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, following up on our call. Based on your progress and upcoming travel, I've designed your new exercise plan for the next two weeks. It focuses on functional strength (3x/week, 45 mins) and incorporates more active recovery (2x/week, 20 mins) that can be done easily in a hotel gym or even your room. Would you like me to send the detailed plan via email or attach it here?",
+    "tags": [
+      "elyx_initiation",
+      "exercise_plan",
+      "travel_adaptation"
+    ]
+  },
+  {
+    "id": 113,
+    "timestamp": "2025-05-06T10:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, thanks. The functional strength sounds good. However, 3x/week at 45 mins might be tough with my Seoul schedule. Could we condense it to 2x/week, maybe 60 mins each, and I'll ensure I hit the active recovery? Or perhaps shorter, more intense sessions? I commit 5 hours, but travel compression means I need flexibility.",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "plan_adjustment",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 114,
+    "timestamp": "2025-05-06T10:30:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. Let's adjust. We can do 2x/week of 60-min strength sessions, focusing on compound movements for efficiency. I'll add specific bodyweight options for hotel rooms. I'll resend the updated plan. For active recovery, how about a 15-min walk daily if possible?",
+    "tags": [
+      "elyx_response",
+      "exercise_plan",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 115,
+    "timestamp": "2025-05-09T08:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Morning team from Seoul. Sleep has been rough with the time difference. My Whoop recovery is 55% today, HRV 45ms. Any quick tips for battling jet lag and maintaining sleep quality here? Also, finding it hard to get enough protein with the local cuisine.",
+    "tags": [
+      "member_query",
+      "travel_impact",
+      "sleep",
+      "diet",
+      "data:wearable",
+      "metric:recovery",
+      "metric:hrv"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "recovery_score": 55,
+      "hrv": 45,
+      "location": "Seoul"
+    }
+  },
+  {
+    "id": 116,
+    "timestamp": "2025-05-09T08:30:00Z",
+    "sender": "Advik",
+    "message": "Rohan, sorry to hear about the jet lag. Focus on getting natural light exposure first thing in the morning here. Avoid heavy meals close to bedtime and limit screen time. Even 10-15 minutes of light movement can help entrain your circadian rhythm. Try to stick to your usual bedtime routine as much as possible.",
+    "tags": [
+      "elyx_response",
+      "sleep",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 117,
+    "timestamp": "2025-05-10T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, quick question. I had a traditional Korean BBQ last night. My CGM showed a peak of 165 mg/dL an hour after, then dropped quickly. Is that within an acceptable range for a high-carb meal? My average post-meal spike has been around 140 mg/dL previously.",
+    "tags": [
+      "member_query",
+      "data:cgm",
+      "diet",
+      "metric:glucose_spike"
+    ],
+    "dataPayload": {
+      "type": "CGM Event Data",
+      "meal_type": "Korean BBQ",
+      "peak_glucose_mg_dL": 165,
+      "time_after_meal_minutes": 60
+    }
+  },
+  {
+    "id": 118,
+    "timestamp": "2025-05-10T11:30:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for a meal like K-BBQ, a peak of 165 mg/dL followed by a quick drop is actually a good response. It shows your body is effectively managing the glucose load. The key is the rapid return to baseline. Keep up the good work on managing portions!",
+    "tags": [
+      "elyx_response",
+      "data_interpretation",
+      "diet"
+    ]
+  },
+  {
+    "id": 119,
+    "timestamp": "2025-05-09T08:45:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for protein in Seoul, look for tofu (dubu) in stews, grilled chicken/beef options, and hard-boiled eggs if available. Convenience stores often have protein drinks or yogurt. If you packed any protein powder, now's the time to use it!",
+    "tags": [
+      "elyx_response",
+      "diet",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 120,
+    "timestamp": "2025-05-13T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Team, back in Singapore. The trip was draining. My cognitive function feels a bit sluggish. What's the latest data saying about my brain health markers? My focus scores on the app have dropped to 6/10 since I returned.",
+    "tags": [
+      "member_query",
+      "cognitive_function",
+      "travel_impact",
+      "metric:focus_score"
+    ],
+    "dataPayload": {
+      "type": "Self-Reported Metric",
+      "metric_name": "Focus Score",
+      "score": 6
+    }
+  },
+  {
+    "id": 121,
+    "timestamp": "2025-05-13T15:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, welcome back. It's common to feel that post-travel dip. Advik, can you pull Rohan's latest sleep consistency, HRV, and stress coherence data? These are often good indicators of cognitive recovery.",
+    "tags": [
+      "elyx_initiation",
+      "cognitive_function",
+      "data_request"
+    ]
+  },
+  {
+    "id": 122,
+    "timestamp": "2025-05-13T15:30:00Z",
+    "sender": "Advik",
+    "message": "Dr. Warren, Rohan: Your average sleep consistency over the last 7 days is 65% (down from 72%), HRV is 46ms (down from 48ms), and stress coherence (from biofeedback) is 58% (down from 65%). This aligns with the perceived sluggishness. Let's prioritize consistent sleep and 2-3 short stress reduction sessions daily for the next few days.",
+    "tags": [
+      "elyx_response",
+      "data:wearable",
+      "data:biofeedback",
+      "metric:sleep_consistency",
+      "metric:hrv",
+      "metric:stress_coherence",
+      "cognitive_function"
+    ],
+    "dataPayload": {
+      "type": "Wearable/Biofeedback Weekly Summary",
+      "sleep_consistency_percent": 65,
+      "hrv": 46,
+      "stress_coherence_percent": 58
+    }
+  },
+  {
+    "id": 123,
+    "timestamp": "2025-05-20T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, time for your updated exercise plan for the next two weeks. Now that you're back, we can reintroduce some higher intensity interval training (HIIT) 2x/week (30 mins) along with 2 strength sessions (45 mins). This will help boost energy and cognitive function. I'll send the details shortly. How does that sound?",
+    "tags": [
+      "elyx_initiation",
+      "exercise_plan",
+      "cognitive_function_support"
+    ]
+  },
+  {
+    "id": 124,
+    "timestamp": "2025-05-20T11:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, HIIT sounds good for energy. Can we make one of the strength sessions a full-body circuit to save time, maybe 35 mins? I'm still trying to balance work with the 5-hour commitment, and efficiency is key. My average weekly exercise time has been 4.2 hours this month.",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "plan_adjustment",
+      "time_management",
+      "metric:exercise_duration"
+    ],
+    "dataPayload": {
+      "type": "Self-Reported Metric",
+      "metric_name": "Weekly Exercise Time",
+      "value_hours": 4.2
+    }
+  },
+  {
+    "id": 125,
+    "timestamp": "2025-05-20T12:00:00Z",
+    "sender": "Rachel",
+    "message": "Absolutely, Rohan. A full-body circuit is a great idea for efficiency. I'll modify one strength session to 35-min circuit training. Updated plan coming your way. Let me know how it feels.",
+    "tags": [
+      "elyx_response",
+      "exercise_plan",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 126,
+    "timestamp": "2025-05-27T09:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Hi Rohan, just a heads-up that your quarterly comprehensive diagnostic blood test is due early next month (Month 6). Ruby will be in touch to arrange the phlebotomy. This will give us a complete picture of your progress, especially with your blood pressure and lipid profile. Please fast for 10-12 hours prior.",
+    "tags": [
+      "elyx_initiation",
+      "medical_test",
+      "logistics",
+      "blood_test"
+    ]
+  },
+  {
+    "id": 127,
+    "timestamp": "2025-05-27T10:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Dr. Warren. Noted on the blood test. I'm keen to see the numbers, especially my cholesterol levels. My last reading was 205 mg/dL total cholesterol and 130 mg/dL LDL-C. Are we on track to see improvements there given the dietary changes?",
+    "tags": [
+      "member_query",
+      "medical_test",
+      "metric:cholesterol",
+      "metric:ldl"
+    ],
+    "dataPayload": {
+      "type": "Last Blood Test Result",
+      "total_cholesterol_mg_dL": 205,
+      "ldl_c_mg_dL": 130
+    }
+  },
+  {
+    "id": 128,
+    "timestamp": "2025-05-27T11:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, yes, the dietary adjustments (increased fiber, healthy fats, reduced saturated fat) are designed to support healthy lipid levels. We've seen positive trends in your glucose, which often correlates. The upcoming test will give us precise data to review your lipid profile.",
+    "tags": [
+      "elyx_response",
+      "diet",
+      "blood_test_prep"
+    ]
+  },
+  {
+    "id": 129,
+    "timestamp": "2025-05-31T17:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Team, wrapping up Month 5. Despite the travel, I feel I've managed to stay mostly on track. The adjusted exercise plan was key. Still working on consistent deep sleep and managing post-travel fatigue, but the glucose numbers are a big win. Looking forward to the blood test results next month. Overall, a challenging but productive month.",
+    "tags": [
+      "member_reflection",
+      "progress_summary",
+      "month_review"
+    ]
+  },
+  {
+    "id": 130,
+    "timestamp": "2025-05-31T17:30:00Z",
+    "sender": "Neel",
+    "message": "Rohan, excellent summary for Month 5. Your adaptability during travel and commitment to adjusting plans is commendable. We've seen sustained positive trends in your glucose and blood pressure, and we're actively addressing sleep and cognitive recovery. The Month 6 blood test will provide valuable insights for the next phase. Well done on a productive month!",
+    "tags": [
+      "elyx_summary",
+      "progress_summary",
+      "month_review"
+    ]
+  },
+  {
+    "id": 131,
+    "timestamp": "2025-06-02T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Morning Rohan! Your Month 6 diagnostic blood test results are in. Dr. Warren will be sharing the summary shortly.",
+    "tags": [
+      "concierge",
+      "logistics"
+    ]
+  },
+  {
+    "id": 132,
+    "timestamp": "2025-06-02T10:30:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, excellent news on your glucose and blood pressure - both remain well within healthy ranges. Your HbA1c is 5.2% and average BP 120/78 mmHg. Regarding lipids, your Total Cholesterol is 5.5 mmol/L, LDL-C 3.8 mmol/L, HDL-C 1.4 mmol/L, and Triglycerides 1.1 mmol/L. While your HDL and Triglycerides are good, we see your LDL-C is still slightly elevated. This will be our primary focus for the next phase. Carla will provide more dietary context.",
+    "tags": [
+      "medical_strategist",
+      "data:blood_test",
+      "progress_report"
+    ],
+    "dataPayload": {
+      "type": "Blood Test Summary",
+      "test_date": "2025-05-30",
+      "hba1c": 5.2,
+      "bp_systolic": 120,
+      "bp_diastolic": 78,
+      "total_cholesterol": 5.5,
+      "ldl_c": 3.8,
+      "hdl_c": 1.4,
+      "triglycerides": 1.1
+    }
+  },
+  {
+    "id": 133,
+    "timestamp": "2025-06-02T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks Dr. Warren. Good to hear about glucose and BP. For LDL-C, is 3.8 mmol/L a significant concern, or just something to keep an eye on? What's the optimal target for my profile?",
+    "tags": [
+      "member_query",
+      "data:blood_test",
+      "metric:ldl_c"
+    ]
+  },
+  {
+    "id": 134,
+    "timestamp": "2025-06-03T09:30:00Z",
+    "sender": "Carla",
+    "message": "Rohan, 3.8 mmol/L for LDL-C is above the optimal range for someone focused on heart disease risk reduction, which for you would be aiming for <2.6 mmol/L. Our strategy will reinforce reducing saturated/trans fats, increasing soluble fiber, and incorporating more plant sterols. I'll send some specific food lists. We might also consider a targeted supplement if diet alone isn't sufficient in a few months. Your CGM data still looks excellent, by the way.",
+    "tags": [
+      "nutritionist",
+      "data:blood_test",
+      "plan_adjustment"
+    ],
+    "dataPayload": {
+      "type": "Blood Test Interpretation",
+      "metric": "LDL-C",
+      "current_value": 3.8,
+      "target_range": "<2.6",
+      "recommended_action": "Dietary adjustments (fiber, plant sterols), monitor for supplement consideration"
+    }
+  },
+  {
+    "id": 135,
+    "timestamp": "2025-06-03T10:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Understood, Carla. So, more oats and beans! Any specific types of fats I should be adding more of, given the focus on heart health?",
+    "tags": [
+      "member_query",
+      "dietary_plan"
+    ]
+  },
+  {
+    "id": 136,
+    "timestamp": "2025-06-04T14:00:00Z",
+    "sender": "Carla",
+    "message": "Absolutely! Focus on monounsaturated fats like avocado, olive oil, and nuts, and omega-3s from fatty fish or flaxseed. I'll send a revised meal guideline later today. Also, just confirming your travel schedule for Jakarta next week?",
+    "tags": [
+      "nutritionist",
+      "dietary_plan"
+    ]
+  },
+  {
+    "id": 137,
+    "timestamp": "2025-06-04T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Yes, flying out Sunday evening. I'm keen to stick to the plan, but dining out in Jakarta can be tricky. Can we plan for more flexible meal options for that week?",
+    "tags": [
+      "member_query",
+      "plan_change_request",
+      "travel"
+    ]
+  },
+  {
+    "id": 138,
+    "timestamp": "2025-06-05T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Noted, Rohan. Carla will factor in your travel for the meal guidelines. Rachel will also be sending your updated exercise plan for the next two weeks, keeping your travel in mind.",
+    "tags": [
+      "concierge",
+      "logistics",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 139,
+    "timestamp": "2025-06-07T10:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Just reviewed my sleep data from Whoop. My deep sleep has dipped slightly this week, averaging 18% of total sleep, down from 22%. Is this cause for concern, or just a blip?",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:sleep"
+    ]
+  },
+  {
+    "id": 140,
+    "timestamp": "2025-06-07T11:30:00Z",
+    "sender": "Advik",
+    "message": "Thanks for flagging, Rohan. A slight dip can be normal, especially with pre-travel stress. Your overall recovery is still good at 78%. Let's monitor it closely over the weekend and during your trip. We can adjust your wind-down routine if it persists.",
+    "tags": [
+      "performance_scientist",
+      "data:wearable",
+      "sleep_analysis"
+    ],
+    "dataPayload": {
+      "type": "Wearable Sleep Data",
+      "date_range": "2025-06-01 to 2025-06-07",
+      "deep_sleep_percentage": 18,
+      "recovery_score": 78,
+      "previous_deep_sleep_avg": 22
+    }
+  },
+  {
+    "id": 141,
+    "timestamp": "2025-06-09T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, here's your updated exercise plan for the next two weeks, tailored for your Jakarta trip. It focuses on bodyweight exercises and short hotel gym routines. Let me know your thoughts!",
+    "tags": [
+      "pt_physiotherapist",
+      "exercise_plan",
+      "travel"
+    ]
+  },
+  {
+    "id": 142,
+    "timestamp": "2025-06-09T10:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Rachel. This looks good for travel. However, post-travel fatigue usually hits me hard. Can we make the first 2-3 days back from Jakarta slightly lighter, maybe active recovery, before ramping back up?",
+    "tags": [
+      "member_query",
+      "plan_change_request",
+      "travel"
+    ]
+  },
+  {
+    "id": 143,
+    "timestamp": "2025-06-10T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. I've adjusted the first few days post-travel to be active recovery focused. I'll send the revised plan shortly. Safe travels!",
+    "tags": [
+      "pt_physiotherapist",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 144,
+    "timestamp": "2025-06-10T10:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Perfect, thanks Rachel. Just boarded my flight to Jakarta. I've packed some healthy snacks and my water bottle. Wish me luck with the local cuisine!",
+    "tags": [
+      "member_update",
+      "travel"
+    ]
+  },
+  {
+    "id": 145,
+    "timestamp": "2025-06-11T11:00:00Z",
+    "sender": "Carla",
+    "message": "Good luck, Rohan! Remember, focus on grilled options, limit sauces, and prioritize fresh fruits/veg. Stay hydrated. Let me know if you need any quick tips while you're there.",
+    "tags": [
+      "nutritionist",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 146,
+    "timestamp": "2025-06-12T15:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, checking in on your sleep and recovery from Jakarta. Your HRV dropped to 35ms last night, and recovery is 45%. This is expected with travel/jet lag. Focus on consistent sleep times where possible.",
+    "tags": [
+      "performance_scientist",
+      "data:wearable",
+      "travel_impact"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "date": "2025-06-12",
+      "location": "Jakarta",
+      "hrv": 35,
+      "recovery_score": 45,
+      "sleep_consistency_score": 60
+    }
+  },
+  {
+    "id": 147,
+    "timestamp": "2025-06-12T16:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Advik. The jet lag is real. I'm finding it hard to focus during meetings. Any quick tips for improving cognitive function when sleep is disrupted like this?",
+    "tags": [
+      "member_query",
+      "cognitive_function",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 148,
+    "timestamp": "2025-06-16T09:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, for cognitive function during jet lag, focus on light exposure at the right times, strategic caffeine, and short power naps if feasible. Hydration and nutrient-dense meals are also key.",
+    "tags": [
+      "medical_strategist",
+      "cognitive_support",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 149,
+    "timestamp": "2025-06-16T10:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Got it, Dr. Warren. Trying to stick to the routine. My blood pressure readings on my home monitor seem to be creeping up slightly during this trip, around 130/85 mmHg. Is this purely stress-related or something to worry about?",
+    "tags": [
+      "member_query",
+      "data:home_monitor",
+      "metric:blood_pressure"
+    ]
+  },
+  {
+    "id": 150,
+    "timestamp": "2025-06-17T09:30:00Z",
+    "sender": "Dr. Warren",
+    "message": "It's common for BP to fluctuate with travel, stress, and dietary changes. 130/85 mmHg is elevated but likely transient. Continue monitoring. We'll review all readings when you're back in Singapore. Focus on your stress management techniques.",
+    "tags": [
+      "medical_strategist",
+      "data:home_monitor",
+      "blood_pressure_analysis"
+    ],
+    "dataPayload": {
+      "type": "Home BP Reading",
+      "date": "2025-06-16",
+      "bp_systolic": 130,
+      "bp_diastolic": 85,
+      "context": "Travel stress"
+    }
+  },
+  {
+    "id": 151,
+    "timestamp": "2025-06-18T14:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, how are you managing your meals in Jakarta? Any particular challenges or successes you'd like to share?",
+    "tags": [
+      "nutritionist",
+      "travel_support"
+    ]
+  },
+  {
+    "id": 152,
+    "timestamp": "2025-06-18T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Meals are okay, mostly sticking to grilled fish/chicken with rice and greens. But finding healthy snacks is tough. Also, my glucose levels from the CGM are showing more spikes than usual after some meals, hitting 8.5 mmol/L. Is that just the travel food?",
+    "tags": [
+      "member_query",
+      "data:cgm",
+      "metric:glucose"
+    ]
+  },
+  {
+    "id": 153,
+    "timestamp": "2025-06-19T10:00:00Z",
+    "sender": "Carla",
+    "message": "Thanks for the update on your CGM, Rohan. 8.5 mmol/L is higher than your usual post-meal peaks. It's likely a combination of travel-related stress, less optimal food choices (even if grilled, portion sizes or hidden sugars can impact), and possibly less physical activity. Try to pair carbs with protein/fiber. We'll review the full CGM data when you're back.",
+    "tags": [
+      "nutritionist",
+      "data:cgm",
+      "glucose_analysis"
+    ],
+    "dataPayload": {
+      "type": "CGM Reading",
+      "date": "2025-06-18",
+      "glucose_peak": 8.5,
+      "context": "Travel, less optimal food choices"
+    }
+  },
+  {
+    "id": 154,
+    "timestamp": "2025-06-20T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Makes sense. I'm back in Singapore on Sunday. Looking forward to getting back to a more consistent routine. How should I approach re-integrating my regular exercise and diet next week?",
+    "tags": [
+      "member_query",
+      "travel_recovery"
+    ]
+  },
+  {
+    "id": 155,
+    "timestamp": "2025-06-23T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Welcome back, Rohan! Glad to hear you're returning. Rachel has already adjusted your exercise plan for the first few days back. Carla will check in on your dietary re-integration.",
+    "tags": [
+      "concierge",
+      "logistics",
+      "travel_recovery"
+    ]
+  },
+  {
+    "id": 156,
+    "timestamp": "2025-06-23T10:00:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, revised exercise plan is attached. It's a lighter start, focusing on mobility and gradual re-entry. We'll ramp up towards the end of the week. Let me know if this feels right.",
+    "tags": [
+      "pt_physiotherapist",
+      "exercise_plan",
+      "plan_adjustment"
+    ]
+  },
+  {
+    "id": 157,
+    "timestamp": "2025-06-23T10:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Rachel, this looks perfect. Just what I need to ease back in. I'm feeling pretty drained still. My Whoop recovery is still low, around 55%, and sleep performance is only 6 hours total. How long does it usually take to fully recover from a trip like that?",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "travel_recovery"
+    ]
+  },
+  {
+    "id": 158,
+    "timestamp": "2025-06-24T09:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, it can take 3-5 days to fully normalize sleep and recovery after significant jet lag, sometimes longer. Your wearable data confirms the fatigue. Prioritize consistent sleep schedule, light exercise, and hydration. We'll track your recovery closely.",
+    "tags": [
+      "performance_scientist",
+      "data:wearable",
+      "sleep_analysis",
+      "travel_recovery"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "date": "2025-06-23",
+      "recovery_score": 55,
+      "total_sleep_hours": 6,
+      "context": "Post-travel jet lag"
+    }
+  },
+  {
+    "id": 159,
+    "timestamp": "2025-06-25T14:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, checking in for our Month 6 review. Overall, a highly productive month despite the travel challenges. Your glucose and BP stability are commendable. The LDL-C is our new primary focus from the blood test. Your adaptability with plans during travel was excellent. For Month 7, we'll double down on lipid management through diet, continue refining cognitive recovery strategies, and ensure consistent sleep. Any final thoughts or priorities for you as we close out Month 6?",
+    "tags": [
+      "concierge_lead",
+      "month_review",
+      "progress_report"
+    ]
+  },
+  {
+    "id": 160,
+    "timestamp": "2025-06-25T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Neel. I agree, it was a challenging but good month. The LDL-C focus is clear. I'm also still very keen on enhancing cognitive function and consistent deep sleep. How can we ensure the travel impacts are minimized on these moving forward?",
+    "tags": [
+      "member_query",
+      "month_review",
+      "future_focus"
+    ]
+  },
+  {
+    "id": 161,
+    "timestamp": "2025-06-26T10:00:00Z",
+    "sender": "Neel",
+    "message": "Excellent points, Rohan. For Month 7, we'll integrate specific 'travel recovery' protocols more formally into your plan, focusing on pre-emptive strategies for sleep and cognitive resilience. We'll also refine your nutrient timing and specific activities to support brain health. Dr. Warren and Advik will lead on that. Expect a detailed plan next week. Well done on Month 6!",
+    "tags": [
+      "concierge_lead",
+      "month_summary",
+      "forward_planning"
+    ]
+  },
+  {
+    "id": 162,
+    "timestamp": "2025-11-01T09:00:00Z",
+    "sender": "Neel",
+    "message": "Hi Rohan, hope you had a good week. Kicking off Month 7! As discussed, the main strategic pillars are aggressive LDL-C management, optimizing cognitive function, and cementing consistent sleep, especially around your travel. Ruby will be sending over the detailed plan shortly.",
+    "tags": [
+      "elyx_update",
+      "plan_overview"
+    ]
+  },
+  {
+    "id": 163,
+    "timestamp": "2025-11-01T09:05:00Z",
+    "sender": "Ruby",
+    "message": "Hi Rohan, the Month 7 plan is now accessible in your portal. It includes updates from Carla on diet for LDL-C, Advik and Dr. Warren on cognitive/sleep, and Rachel on your exercise schedule. Let us know if you have any immediate questions.",
+    "tags": [
+      "elyx_update",
+      "plan_delivery"
+    ]
+  },
+  {
+    "id": 164,
+    "timestamp": "2025-11-01T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks Neel & Ruby. Just reviewing the plan. Carla, your proposed dietary changes look quite significant, especially the increase in plant-based proteins. How flexible is this, particularly with my upcoming Jakarta trip?",
+    "tags": [
+      "member_query",
+      "plan_review",
+      "logistics:travel",
+      "nutrition"
+    ]
+  },
+  {
+    "id": 165,
+    "timestamp": "2025-11-02T10:15:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, great question. The focus is on increasing soluble fiber and specific healthy fats to aid LDL-C reduction. We can certainly adapt it for your travel. I'll send a 'travel-friendly' food list and some simple swaps for Jakarta. The key is consistency where possible.",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "logistics:travel"
+    ]
+  },
+  {
+    "id": 166,
+    "timestamp": "2025-11-03T08:45:00Z",
+    "sender": "Advik",
+    "message": "Good morning Rohan, checking in on your baseline metrics for the week. Your average sleep duration last night was 6h 15m, with 18% deep sleep and 12% REM. HRV was 48ms. Recovery was 55%. Any initial thoughts on how you felt?",
+    "tags": [
+      "elyx_update",
+      "data:wearable",
+      "metric:sleep",
+      "metric:hrv"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "sleep_duration_hours": 6.25,
+      "deep_sleep_percent": 18,
+      "rem_sleep_percent": 12,
+      "hrv_ms": 48,
+      "recovery_score_percent": 55
+    }
+  },
+  {
+    "id": 167,
+    "timestamp": "2025-11-03T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Advik, felt a bit groggy this morning, explains the recovery. I'm keen on improving the deep sleep percentage. What's the target for deep sleep for optimal cognitive function, and what specific pre-bed routine changes should I prioritize?",
+    "tags": [
+      "member_query",
+      "data:wearable",
+      "metric:sleep",
+      "cognitive_function"
+    ]
+  },
+  {
+    "id": 168,
+    "timestamp": "2025-11-03T14:30:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, for optimal cognitive function, we aim for 20-25% deep sleep consistently. Prioritize light exposure in the morning, limit blue light 2 hours before bed, and ensure your evening meal is not too heavy or close to bedtime. Advik will share specific pre-bed protocols.",
+    "tags": [
+      "elyx_response",
+      "medical_advice",
+      "cognitive_function",
+      "sleep"
+    ]
+  },
+  {
+    "id": 169,
+    "timestamp": "2025-11-04T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, just confirming your updated exercise plan for the next two weeks. It includes more resistance training days to support muscle mass, which is beneficial for metabolic health. Let me know if the schedule works with your current commitments.",
+    "tags": [
+      "elyx_update",
+      "exercise_plan"
+    ]
+  },
+  {
+    "id": 170,
+    "timestamp": "2025-11-04T13:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, the resistance days look good, but Tuesday at 6 AM is tough with my early calls. Can we swap that to Wednesday evening or Saturday morning instead? I only have about 45 mins max on those days.",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "logistics:scheduling"
+    ]
+  },
+  {
+    "id": 171,
+    "timestamp": "2025-11-04T15:00:00Z",
+    "sender": "Rachel",
+    "message": "Understood, Rohan. Yes, we can certainly make that adjustment. I'll send over a revised plan with Wednesday evening or Saturday morning options, tailored to a 45-minute window. Flexibility is key!",
+    "tags": [
+      "elyx_response",
+      "exercise_plan",
+      "logistics:scheduling"
+    ]
+  },
+  {
+    "id": 172,
+    "timestamp": "2025-11-07T08:00:00Z",
+    "sender": "Ruby",
+    "message": "Hi Rohan, just a quick reminder about your Jakarta trip starting Sunday. Do you have any last-minute questions regarding the travel protocols Dr. Warren and Advik shared?",
+    "tags": [
+      "elyx_update",
+      "logistics:travel"
+    ]
+  },
+  {
+    "id": 173,
+    "timestamp": "2025-11-07T11:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Ruby, thanks for the reminder. I've packed the red-light glasses. Advik, what's the optimal light exposure strategy when arriving in a new time zone? Should I immediately seek bright light or ease into it?",
+    "tags": [
+      "member_query",
+      "logistics:travel",
+      "sleep",
+      "cognitive_function"
+    ]
+  },
+  {
+    "id": 174,
+    "timestamp": "2025-11-07T14:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, upon arrival, immediately seek bright natural light, especially in the morning hours of your destination. This helps reset your circadian rhythm faster. Avoid napping unless absolutely necessary and keep naps short (20-30 mins max).",
+    "tags": [
+      "elyx_response",
+      "sleep",
+      "cognitive_function",
+      "logistics:travel"
+    ]
+  },
+  {
+    "id": 175,
+    "timestamp": "2025-11-10T07:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Checking in from Jakarta. First night was rough. Only 5h 20m sleep, 10% deep, 8% REM. HRV dropped to 38ms. Recovery 25%. Feeling the jet lag. Any immediate fixes?",
+    "tags": [
+      "member_update",
+      "data:wearable",
+      "metric:sleep",
+      "metric:hrv",
+      "logistics:travel"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "sleep_duration_hours": 5.33,
+      "deep_sleep_percent": 10,
+      "rem_sleep_percent": 8,
+      "hrv_ms": 38,
+      "recovery_score_percent": 25
+    }
+  },
+  {
+    "id": 176,
+    "timestamp": "2025-11-10T09:00:00Z",
+    "sender": "Advik",
+    "message": "Thanks for the update, Rohan. This is expected with time zone changes. Focus on the light exposure as discussed. Try to get a short, brisk walk outside. For the evening, ensure your room is completely dark and cool. We'll monitor your sleep closely. Don't worry, it usually improves after the first 2-3 nights.",
+    "tags": [
+      "elyx_response",
+      "sleep",
+      "logistics:travel"
+    ]
+  },
+  {
+    "id": 177,
+    "timestamp": "2025-11-12T10:00:00Z",
+    "sender": "Carla",
+    "message": "Hi Rohan, how are the dietary adjustments going in Jakarta? Remember the focus on fiber and healthy fats for LDL-C. Are you finding suitable options?",
+    "tags": [
+      "elyx_query",
+      "nutrition",
+      "logistics:travel"
+    ]
+  },
+  {
+    "id": 178,
+    "timestamp": "2025-11-12T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, finding fiber-rich options is challenging. Lots of fried food. My BP this morning was 138/88. Glucose is stable at 95 mg/dL. Any specific recommendations for quick, healthy snacks or meal components I can find easily here?",
+    "tags": [
+      "member_query",
+      "nutrition",
+      "logistics:travel",
+      "metric:blood_pressure",
+      "metric:glucose"
+    ],
+    "dataPayload": {
+      "type": "Health Metrics",
+      "blood_pressure_systolic": 138,
+      "blood_pressure_diastolic": 88,
+      "glucose_mg_dl": 95
+    }
+  },
+  {
+    "id": 179,
+    "timestamp": "2025-11-12T15:30:00Z",
+    "sender": "Carla",
+    "message": "Rohan, for snacks, look for local fruits like papaya or dragon fruit, plain nuts (almonds, walnuts), or yogurt if available. For meals, prioritize grilled fish/chicken with steamed vegetables and brown rice if possible. Avoid sauces and deep-fried items. The BP is slightly elevated, likely due to travel stress and diet deviation. Let's focus on hydration and minimizing sodium.",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "logistics:travel",
+      "medical_advice"
+    ]
+  },
+  {
+    "id": 180,
+    "timestamp": "2025-11-14T09:00:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, this marks two weeks since your last exercise plan update. Given your travel, I've prepared a revised plan focusing on bodyweight exercises and short hotel gym routines. It's designed to be flexible. Let me know if you need any adjustments for your return to Singapore.",
+    "tags": [
+      "elyx_update",
+      "exercise_plan"
+    ]
+  },
+  {
+    "id": 181,
+    "timestamp": "2025-11-14T11:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Rachel, thanks. The bodyweight options are perfect for now. My flight back is tomorrow evening. I anticipate being quite tired. Should I completely rest for a day or two upon return, or try to get some light activity in?",
+    "tags": [
+      "member_query",
+      "exercise_plan",
+      "logistics:travel",
+      "recovery"
+    ]
+  },
+  {
+    "id": 182,
+    "timestamp": "2025-11-14T14:30:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, upon return, prioritize rest and rehydration. A light walk or gentle stretching is fine, but avoid high-intensity exercise for 24-48 hours. Focus on re-establishing your sleep routine and consistent meal times. This will aid in recovery and cognitive rebound.",
+    "tags": [
+      "elyx_response",
+      "medical_advice",
+      "recovery",
+      "sleep"
+    ]
+  },
+  {
+    "id": 183,
+    "timestamp": "2025-11-18T09:00:00Z",
+    "sender": "Advik",
+    "message": "Welcome back, Rohan. Checking your wearable data since your return. Your sleep duration averaged 7h 5m last night, deep sleep improved to 19%, REM 15%. HRV is back up to 45ms. Recovery 78%. Excellent rebound! How are you feeling overall?",
+    "tags": [
+      "elyx_update",
+      "data:wearable",
+      "metric:sleep",
+      "metric:hrv",
+      "recovery"
+    ],
+    "dataPayload": {
+      "type": "Wearable Daily Summary",
+      "sleep_duration_hours": 7.08,
+      "deep_sleep_percent": 19,
+      "rem_sleep_percent": 15,
+      "hrv_ms": 45,
+      "recovery_score_percent": 78
+    }
+  },
+  {
+    "id": 184,
+    "timestamp": "2025-11-18T10:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Advik, feeling much better, less brain fog. Good to see the numbers recovering. What's the key factor in this quick rebound? Is it just getting back to my routine, or did the travel protocols really help?",
+    "tags": [
+      "member_query",
+      "recovery",
+      "cognitive_function",
+      "sleep"
+    ]
+  },
+  {
+    "id": 185,
+    "timestamp": "2025-11-18T14:00:00Z",
+    "sender": "Advik",
+    "message": "It's a combination, Rohan. Your adherence to the light exposure and hydration protocols during travel minimized the initial disruption, and then getting back to your structured routine, especially sleep timing, allowed for rapid recovery. Consistent effort pays off.",
+    "tags": [
+      "elyx_response",
+      "sleep",
+      "cognitive_function",
+      "recovery"
+    ]
+  },
+  {
+    "id": 186,
+    "timestamp": "2025-11-22T10:00:00Z",
+    "sender": "Carla",
+    "message": "Rohan, checking in on your dietary adherence for LDL-C since returning. Have you been able to incorporate the plant-based protein and fiber targets more consistently?",
+    "tags": [
+      "elyx_query",
+      "nutrition",
+      "ldl_c"
+    ]
+  },
+  {
+    "id": 187,
+    "timestamp": "2025-11-22T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, mostly. I've swapped breakfast to oats with berries and seeds, and increased my vegetable intake. Still finding it hard to get enough lentils/beans daily. Any quick recipes for those? My BP has been stable at 128/82 since returning.",
+    "tags": [
+      "member_update",
+      "nutrition",
+      "ldl_c",
+      "metric:blood_pressure"
+    ],
+    "dataPayload": {
+      "type": "Health Metrics",
+      "blood_pressure_systolic": 128,
+      "blood_pressure_diastolic": 82
+    }
+  },
+  {
+    "id": 188,
+    "timestamp": "2025-11-22T16:00:00Z",
+    "sender": "Carla",
+    "message": "Excellent news on the BP, Rohan! For lentils/beans, try adding them to soups, salads, or even blending them into a dip like hummus. I'll send a few quick, versatile recipes. Consistency is key for LDL-C impact.",
+    "tags": [
+      "elyx_response",
+      "nutrition",
+      "ldl_c"
+    ]
+  },
+  {
+    "id": 189,
+    "timestamp": "2025-11-28T10:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, closing out Month 7. Overall, a strong month for adapting to travel and rebounding quickly, particularly with sleep and cognitive function. Your BP has stabilized well. The LDL-C focus is a longer game, but your dietary shifts are positive. We'll continue this momentum into Month 8. Any final thoughts or areas you'd like to prioritize for next month?",
+    "tags": [
+      "elyx_update",
+      "month_review"
+    ]
+  },
+  {
+    "id": 190,
+    "timestamp": "2025-11-28T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Neel, I agree, the travel recovery was impressive. My cognitive clarity has definitely improved. For Month 8, I want to ensure we solidify the LDL-C reductions, perhaps look at specific supplements if diet isn't enough, and also integrate more 'brain-training' activities. I'm ready to push a bit more on the exercise front too.",
+    "tags": [
+      "member_feedback",
+      "month_review",
+      "ldl_c",
+      "cognitive_function",
+      "exercise"
+    ]
+  },
+  {
+    "id": 191,
+    "timestamp": "2025-11-28T16:00:00Z",
+    "sender": "Neel",
+    "message": "Excellent feedback, Rohan. We'll incorporate those priorities into your Month 8 plan. Dr. Warren and Carla will review the supplement angle for LDL-C, and Advik can integrate cognitive training. Rachel will ramp up exercise. Look out for the plan early next week. Well done this month!",
+    "tags": [
+      "elyx_response",
+      "month_review",
+      "next_steps"
+    ]
+  },
+  {
+    "id": 192,
+    "timestamp": "2025-08-01T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Good morning, Rohan! Kicking off Month 8. Your personalized plan, based on your feedback, is now live. Key focus areas: deeper LDL-C reduction strategies, enhanced cognitive training, and an increased intensity exercise protocol. Dr. Warren and Carla have reviewed supplement options. Advik has integrated new brain-training activities. Rachel has prepared a challenging but progressive exercise plan. Please review and let us know your thoughts!",
+    "tags": [
+      "plan_update",
+      "month_start",
+      "priority_setting"
+    ]
+  },
+  {
+    "id": 193,
+    "timestamp": "2025-08-01T14:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Thanks, Ruby. Just reviewing the plan now. For the exercise, Rachel, the morning slots are a bit tight with my early calls. Can we shift some of the strength sessions to late evenings? Also, Dr. Warren, regarding the LDL-C supplements, what's the rationale for the specific Omega-3 dosage?",
+    "tags": [
+      "member_query",
+      "plan_adjustment",
+      "logistics",
+      "medication_query"
+    ]
+  },
+  {
+    "id": 194,
+    "timestamp": "2025-08-02T09:15:00Z",
+    "sender": "Rachel",
+    "message": "Hi Rohan, absolutely, we can adjust the strength sessions to evenings. I'll send over a revised schedule by end of day today. We'll ensure the intensity is still optimal for muscle recovery despite the later timing.",
+    "tags": [
+      "plan_adjustment",
+      "exercise"
+    ]
+  },
+  {
+    "id": 195,
+    "timestamp": "2025-08-02T10:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, regarding the Omega-3 dosage for LDL-C, the proposed 2g EPA+DHA daily is based on clinical studies showing efficacy for triglyceride reduction and minor LDL-C impact, alongside its anti-inflammatory benefits, which support overall cardiovascular health. It complements the dietary changes Carla has outlined. We're aiming for a synergistic effect. It's a low-risk, high-potential addition.",
+    "tags": [
+      "medical_advice",
+      "medication_info",
+      "metric:ldl_c",
+      "supplements"
+    ]
+  },
+  {
+    "id": 196,
+    "timestamp": "2025-08-05T11:00:00Z",
+    "sender": "Advik",
+    "message": "Rohan, just checking in on the new cognitive training activities. How are you finding the 'NeuroFlow' app and the daily 15-min meditation? Your wearable data shows improved sleep consistency this week, which is great for cognitive function!",
+    "tags": [
+      "performance_science",
+      "cognitive_health",
+      "wearable_data_check",
+      "metric:sleep"
+    ],
+    "dataPayload": {
+      "type": "Wearable Weekly Summary",
+      "sleep_consistency_score": "Improved",
+      "avg_sleep_duration_hours": 7.1,
+      "avg_hrv_ms": 55
+    }
+  },
+  {
+    "id": 197,
+    "timestamp": "2025-08-05T15:45:00Z",
+    "sender": "Rohan Patel",
+    "message": "Advik, the NeuroFlow app is surprisingly engaging, much better than I expected. The meditation is still a work in progress, but I'm sticking with it. My focus during work has been notably sharper these past few days. My BP this morning was 128/78, which is consistent. Also, my morning recovery score from Whoop was 72%.",
+    "tags": [
+      "member_update",
+      "cognitive_health",
+      "data:wearable",
+      "data:bp_reading",
+      "metric:bp",
+      "metric:recovery_score"
+    ],
+    "dataPayload": {
+      "type": "Daily Health Metrics",
+      "blood_pressure": {
+        "systolic": 128,
+        "diastolic": 78
+      },
+      "whoop_recovery_score": 72
+    }
+  },
+  {
+    "id": 198,
+    "timestamp": "2025-08-08T09:00:00Z",
+    "sender": "Carla",
+    "message": "Fantastic to hear, Rohan! That improved focus aligns with better sleep and consistent nutrition. Speaking of which, how are you managing the new dietary focus for LDL-C, especially incorporating more soluble fiber and plant sterols? Your CGM data from last week shows excellent stability.",
+    "tags": [
+      "nutrition",
+      "cgm_data_check",
+      "metric:ldl_c",
+      "diet"
+    ],
+    "dataPayload": {
+      "type": "CGM Weekly Summary",
+      "avg_glucose_mg_dL": 95,
+      "time_in_range_percent": 98,
+      "glucose_variability_cv": 12
+    }
+  },
+  {
+    "id": 199,
+    "timestamp": "2025-08-08T14:15:00Z",
+    "sender": "Rohan Patel",
+    "message": "Carla, the dietary changes are manageable. I've been diligent with the oats and adding psyllium husk. I did have a busy travel week coming up though. I'll be in Jakarta from Sunday for 5 days. Any quick tips for maintaining the diet and exercise while I'm there? And Rachel, my exercise plan needs a travel modification.",
+    "tags": [
+      "member_query",
+      "travel_planning",
+      "diet",
+      "exercise"
+    ]
+  },
+  {
+    "id": 200,
+    "timestamp": "2025-08-09T10:30:00Z",
+    "sender": "Rachel",
+    "message": "Rohan, understood. I've prepared a concise travel workout plan focusing on bodyweight and hotel gym options for Jakarta. It'll be sent shortly. It's designed to maintain your strength and cardio without needing extensive equipment. Let me know if the hotel gym photos help!",
+    "tags": [
+      "exercise",
+      "travel_planning",
+      "plan_update"
+    ]
+  },
+  {
+    "id": 201,
+    "timestamp": "2025-08-09T11:00:00Z",
+    "sender": "Carla",
+    "message": "For Jakarta, Rohan, focus on plant-based options where possible. Look for local fruits, vegetables, and whole grains. If eating out, choose grilled or steamed dishes. Carry your psyllium husk if you can. Hydration is key! And try to stick to your supplement routine. We'll check in on your adherence after you return.",
+    "tags": [
+      "nutrition",
+      "travel_planning",
+      "diet"
+    ]
+  },
+  {
+    "id": 202,
+    "timestamp": "2025-08-16T17:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "Back from Jakarta. The travel plan was a lifesaver, Rachel! Managed 4 out of 5 workouts. Diet was tougher but I mostly stuck to it. Sleep was a bit disrupted, my average recovery score was 45% during the trip. My BP was 135/85 this morning, a bit higher than usual.",
+    "tags": [
+      "member_update",
+      "travel_impact",
+      "data:wearable",
+      "data:bp_reading",
+      "metric:recovery_score",
+      "metric:bp"
+    ],
+    "dataPayload": {
+      "type": "Travel Impact Summary",
+      "workouts_completed": 4,
+      "total_workouts_planned": 5,
+      "avg_recovery_score_during_travel": 45,
+      "blood_pressure_post_travel": {
+        "systolic": 135,
+        "diastolic": 85
+      }
+    }
+  },
+  {
+    "id": 203,
+    "timestamp": "2025-08-17T09:30:00Z",
+    "sender": "Advik",
+    "message": "Welcome back, Rohan! Good job adapting on the go. The recovery dip is expected with travel, but your adherence to workouts is commendable. Let's focus on re-establishing your routine this week. We'll monitor your sleep and recovery closely. Expect a rebound.",
+    "tags": [
+      "performance_science",
+      "travel_recovery",
+      "wearable_data_review"
+    ]
+  },
+  {
+    "id": 204,
+    "timestamp": "2025-08-18T10:00:00Z",
+    "sender": "Dr. Warren",
+    "message": "Rohan, the slight BP increase post-travel is likely due to stress and routine disruption. It should normalize quickly with your return to routine. Continue monitoring it daily. We'll reassess if it remains elevated. Keep up with the Omega-3s.",
+    "tags": [
+      "medical_advice",
+      "bp_management",
+      "travel_impact"
+    ]
+  },
+  {
+    "id": 205,
+    "timestamp": "2025-08-20T14:00:00Z",
+    "sender": "Rohan Patel",
+    "message": "BP is back to 125/75 today, so that's good. Feel like my energy is returning. Advik, are there any other cognitive exercises we can layer in? I'm finding these quite beneficial and want to push the envelope here.",
+    "tags": [
+      "member_query",
+      "cognitive_health",
+      "data:bp_reading",
+      "metric:bp"
+    ],
+    "dataPayload": {
+      "type": "Daily Health Metrics",
+      "blood_pressure": {
+        "systolic": 125,
+        "diastolic": 75
+      }
+    }
+  },
+  {
+    "id": 206,
+    "timestamp": "2025-08-21T09:00:00Z",
+    "sender": "Advik",
+    "message": "Excellent news on the BP, Rohan! Given your enthusiasm, we can certainly explore adding specific 'dual-task' exercises or even 'brain-game' apps that challenge working memory and processing speed. I'll send over some options for you to try by tomorrow. Your engagement with cognitive training has been outstanding this month.",
+    "tags": [
+      "performance_science",
+      "cognitive_health",
+      "plan_update"
+    ]
+  },
+  {
+    "id": 207,
+    "timestamp": "2025-08-26T10:00:00Z",
+    "sender": "Neel",
+    "message": "Rohan, Neel here for our monthly strategic review. Closing out Month 8, I'm genuinely impressed with your adaptability, especially through travel. Your consistent BP readings and proactive approach to cognitive enhancement are real wins. The LDL-C strategy is on track, and we'll re-evaluate with the next blood panel. Any final thoughts or areas you'd like to refine as we look towards Month 9?",
+    "tags": [
+      "strategic_review",
+      "month_end",
+      "progress_report"
+    ]
+  },
+  {
+    "id": 208,
+    "timestamp": "2025-08-26T15:30:00Z",
+    "sender": "Rohan Patel",
+    "message": "Neel, thanks for the review. I agree, this month felt productive. The cognitive work has been a highlight. For Month 9, I'd like to dive deeper into the LDL-C, perhaps explore some advanced dietary approaches or even consider a slight increase in specific supplements if the progress isn't as rapid as we'd like. Also, let's keep the exercise intensity high, I'm feeling strong.",
+    "tags": [
+      "member_feedback",
+      "future_planning",
+      "metric:ldl_c",
+      "exercise"
+    ]
+  },
+  {
+    "id": 209,
+    "timestamp": "2025-08-27T09:00:00Z",
+    "sender": "Ruby",
+    "message": "Excellent feedback, Rohan! We'll integrate these priorities for Month 9. Dr. Warren and Carla will review the LDL-C strategy, and Rachel will ensure the exercise plan continues to challenge you. Look out for the updated plan early next week. Well done this month!",
+    "tags": [
+      "plan_confirmation",
+      "month_end",
+      "next_steps"
+    ]
+  }
+]

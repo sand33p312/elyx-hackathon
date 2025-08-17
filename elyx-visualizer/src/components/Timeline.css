@@ -1,0 +1,95 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  max-height: 45%; /* It can be up to 45% of the panel, but can also be smaller */
+  flex-shrink: 0; /* Prevents this component from shrinking when space is tight */
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.timeline h2 {
+  padding: 16px;
+  background-color: #3d5a80; /* A professional blue */
+  color: white;
+  margin: 0;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.timeline-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 10px;
+}
+
+/* --- SCROLLBAR STYLING --- */
+.timeline-list::-webkit-scrollbar {
+  width: 8px;
+}
+.timeline-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.timeline-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+.timeline-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+.timeline-event {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #e9ebee;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* --- HOVER EFFECT --- */
+.timeline-event:hover {
+  background-color: #f0f2f5;
+}
+
+.timeline-event.selected {
+  background-color: #e0eafc; /* A light blue to indicate selection */
+  border-left: 4px solid #3d5a80;
+  padding-left: 8px;
+}
+
+.event-date {
+  background-color: #3d5a80;
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  padding: 8px;
+  border-radius: 6px;
+  text-align: center;
+  min-width: 50px;
+  margin-right: 15px;
+}
+
+.event-details p {
+  margin: 0;
+}
+
+.event-title {
+  font-weight: 500;
+  color: #1c1e21;
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.event-sender {
+  font-size: 0.75rem;
+  color: #606770;
+}
+
+.no-events {
+  text-align: center;
+  color: #606770;
+  padding: 20px;
+}

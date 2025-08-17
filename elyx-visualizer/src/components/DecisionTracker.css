@@ -1,0 +1,83 @@
+.decision-tracker {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* This makes the component take up all remaining vertical space */
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden; /* Important for flex-grow to work correctly */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  min-height: 0; /* FIX: Prevents the component from overflowing its container */
+}
+
+.decision-tracker h2 {
+  padding: 12px; /* Compressed padding */
+  background-color: #0077b6; /* A clear, authoritative blue */
+  color: white;
+  margin: 0;
+  text-align: center;
+  font-size: 1rem; /* Compressed font size */
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.decision-tracker.placeholder {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.decision-tracker.placeholder p {
+  padding: 0 20px;
+  color: #606770;
+}
+
+.decision-summary {
+  padding: 10px; /* Compressed padding */
+  background-color: #f0f8ff; /* Light alice blue */
+  border-bottom: 1px solid #ddd;
+  overflow-y: auto;
+  max-height: 90px; /* Compressed max-height */
+  flex-shrink: 0; /* Prevent this section from shrinking too much */
+}
+
+.decision-summary p {
+  margin: 0 0 8px 0;
+  font-size: 0.95rem; /* Increased font size for event text */
+}
+
+.decision-summary p:last-child {
+  margin-bottom: 0;
+}
+
+.decision-title {
+  color: #005a8d;
+}
+
+.context-header {
+  font-size: 0.85rem; /* Compressed font size */
+  padding: 8px 12px; /* Compressed padding */
+  margin: 0;
+  background-color: #f7f7f7;
+  border-bottom: 1px solid #ddd;
+  color: #333;
+  flex-shrink: 0; /* Prevent this header from shrinking */
+}
+
+.context-messages {
+  flex-grow: 1; /* Allows this section to take up remaining space */
+  overflow-y: auto;
+  padding: 12px;
+  font-size: 1rem; /* Increased font size for better readability */
+  min-height: 50px; /* Ensures it's always visible even if content is small */
+}
+
+.context-message {
+  margin-bottom: 12px;
+  line-height: 1.5;
+  color: #333;
+}
+
+.context-sender {
+  font-weight: bold;
+  margin-right: 5px;
+  color: #005a8d;
+}

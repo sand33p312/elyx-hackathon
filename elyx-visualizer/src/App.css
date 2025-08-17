@@ -1,0 +1,76 @@
+/* General styles for the whole app */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #e9ebee; /* A very light grey for the page background */
+}
+
+/* Main container for the entire application */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Header styling */
+.app-header {
+  background-color: #332d1a;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(181, 10, 10, 0.2);
+  z-index: 10;
+  flex-shrink: 0; /* Prevent header from shrinking */
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.app-header p {
+  margin: 2.1px 0 0;
+  opacity: 0.8;
+  font-size: 0.9rem; 
+}
+
+/* Main content area using CSS Grid */
+.main-content {
+  display: grid;
+  /* Defines three columns: Left (2fr), Middle (3fr), Right (1.5fr) */
+  grid-template-columns: 2fr 3fr 1.5fr;
+  gap: 20px;
+  padding: 20px;
+  flex-grow: 1;
+  overflow: hidden;
+}
+
+/* Styling for each panel */
+.left-panel,
+.middle-panel,
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: calc(100vh - 100px);
+  overflow: hidden; 
+}
+
+/* The middle panel contains the ChatWindow, which needs to be full height */
+.middle-panel .chat-window {
+  height: 100%;
+}
+
+/* Loading screen styling */
+.loading-screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.5rem;
+  color: #333;
+}
