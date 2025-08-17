@@ -10,8 +10,6 @@ import './ChatWindow.css'; // We will create this CSS file next
 const ChatWindow = ({ messages, title }) => {
   const endOfMessagesRef = useRef(null);
 
-  // This effect will automatically scroll to the bottom of the chat window
-  // whenever new messages are loaded.
   useEffect(() => {
     endOfMessagesRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages]);

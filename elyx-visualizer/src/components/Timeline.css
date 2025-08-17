@@ -1,8 +1,8 @@
 .timeline {
   display: flex;
   flex-direction: column;
-  max-height: 45%; /* It can be up to 45% of the panel, but can also be smaller */
-  flex-shrink: 0; /* Prevents this component from shrinking when space is tight */
+  max-height: 45%;
+  flex-shrink: 0;
   background-color: #ffffff;
   border-radius: 8px;
   overflow: hidden;
@@ -11,7 +11,7 @@
 
 .timeline h2 {
   padding: 16px;
-  background-color: #3d5a80; /* A professional blue */
+  background-color: #3d5a80;
   color: white;
   margin: 0;
   text-align: center;
@@ -55,7 +55,7 @@
 }
 
 .timeline-event.selected {
-  background-color: #e0eafc; /* A light blue to indicate selection */
+  background-color: #e0eafc;
   border-left: 4px solid #3d5a80;
   padding-left: 8px;
 }

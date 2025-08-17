@@ -17,7 +17,7 @@ function App() {
 
   // useEffect hook to fetch the conversation data when the app loads
   useEffect(() => {
-    fetch('/conversations.json') // Fetches the JSON file from the 'public' folder
+    fetch('/conversations.json')
       .then(response => {
         if (!response.ok) {
           throw new Error('Network response was not ok');
@@ -25,7 +25,6 @@ function App() {
         return response.json();
       })
       .then(data => {
-        // Add a unique ID to each message for better state management
         const messagesWithIds = data.map((msg, index) => ({ ...msg, id: index }));
         setMessages(messagesWithIds);
         setLoading(false);
@@ -34,7 +33,7 @@ function App() {
         console.error("Error fetching conversation data:", error);
         setLoading(false);
       });
-  }, []); // The empty dependency array ensures this effect runs only once on mount
+  }, []);
 
   /**
    * Handles the selection of an event from the Timeline component.
@@ -44,24 +43,17 @@ function App() {
   const handleEventSelect = (eventMessage) => {
     setSelectedEvent(eventMessage);
 
-    // --- Rationale-Finding Logic ---
-    // This is a simple implementation. A more advanced version could use the 'tags'
-    // you generated to find more specific connections.
-    // Here, we find messages that occurred in the 3 days leading up to the event.
     const eventTime = new Date(eventMessage.timestamp).getTime();
     const threeDaysInMillis = 3 * 24 * 60 * 60 * 1000;
 
     const relevantMessages = messages.filter(msg => {
       const msgTime = new Date(msg.timestamp).getTime();
-      // Filter for messages that are before the event and within the 3-day window
       return msgTime < eventTime && (eventTime - msgTime) <= threeDaysInMillis;
     });
 
-    // We'll show the last 5 relevant messages as context
     setRelatedMessages(relevantMessages.slice(-5));
   };
 
-  // Display a loading message while the data is being fetched
   if (loading) {
     return <div className="loading-screen">Loading Member Journey...</div>;
   }

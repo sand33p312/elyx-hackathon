@@ -3,7 +3,7 @@
   display: flex;
   flex-direction: column;
   height: 100%;
-  background-color: #f0f2f5; /* A light grey background like WhatsApp */
+  background-color: #f0f2f5; 
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
@@ -11,7 +11,7 @@
 
 .chat-window h2 {
   padding: 16px;
-  background-color: #005e54; /* Elyx brand color - dark teal */
+  background-color: #005e54; 
   color: white;
   margin: 0;
   text-align: center;
@@ -25,7 +25,7 @@
   padding: 20px;
   display: flex;
   flex-direction: column;
-  gap: 12px; /* Space between messages */
+  gap: 12px;
 }
 
 /* --- SCROLLBAR STYLING --- */
@@ -60,13 +60,13 @@
 .message-bubble {
   padding: 10px 15px;
   border-radius: 18px;
-  color: #111b21; /* Dark text for readability */
+  color: #111b21; 
 }
 
 .message-text {
   margin: 0;
-  white-space: pre-wrap; /* Respects newlines in the message */
-  word-wrap: break-word; /* Prevents long text from overflowing */
+  white-space: pre-wrap;
+  word-wrap: break-word;
 }
 
 .timestamp {
@@ -77,22 +77,22 @@
 
 /* Styling for messages sent by the member (Rohan) */
 .message.member {
-  align-self: flex-end; /* Aligns to the right */
+  align-self: flex-end; 
   align-items: flex-end;
 }
 
 .message.member .message-bubble {
-  background-color: #dcf8c6; /* Light green for member's messages */
+  background-color: #dcf8c6;
   border-bottom-right-radius: 4px;
 }
 
 /* Styling for messages sent by the Elyx team */
 .message.elyx {
-  align-self: flex-start; /* Aligns to the left */
+  align-self: flex-start; 
   align-items: flex-start;
 }
 
 .message.elyx .message-bubble {
-  background-color: #ffffff; /* White for Elyx's messages */
+  background-color: #ffffff; 
   border-bottom-left-radius: 4px;
 }

@@ -10,10 +10,7 @@ import './Timeline.css';
 const Timeline = ({ messages, onEventSelect }) => {
   const [selectedEventId, setSelectedEventId] = useState(null);
 
-  // useMemo will cache the filtered events so we don't recalculate on every render.
   const significantEvents = useMemo(() => {
-    // --- IMPROVED LOGIC ---
-    // We'll look for both specific tags AND keywords in the message text.
 
     const eventTags = [
       'event:diagnostic_test',
@@ -33,20 +30,18 @@ const Timeline = ({ messages, onEventSelect }) => {
     ];
 
     return messages.filter(msg => {
-      // Check if the message has any of the important tags
       const hasEventTag = msg.tags && msg.tags.some(tag => eventTags.includes(tag));
 
-      // Check if the message text contains any of the important keywords
       const messageText = msg.message.toLowerCase();
       const hasEventKeyword = eventKeywords.some(keyword => messageText.includes(keyword));
 
       return hasEventTag || hasEventKeyword;
     });
-  }, [messages]); // This will only re-run if the 'messages' prop changes.
+  }, [messages]);
 
   const handleEventClick = (event) => {
     setSelectedEventId(event.id);
-    onEventSelect(event); // Pass the selected event up to App.jsx
+    onEventSelect(event);
   };
 
   return (

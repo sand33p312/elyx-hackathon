@@ -24,7 +24,7 @@ body {
   text-align: center;
   box-shadow: 0 2px 4px rgba(181, 10, 10, 0.2);
   z-index: 10;
-  flex-shrink: 0; /* Prevent header from shrinking */
+  flex-shrink: 0; 
 }
 
 .app-header h1 {
