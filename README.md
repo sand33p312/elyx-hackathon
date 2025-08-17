@@ -9,7 +9,7 @@ There are two main parts to this project: the Backend (for generating data) and 
 
 # Part 1: Backend - Data Generation
 
-# This script uses the Gemini API to generate the conversations.json file needed by the frontend.
+This script uses the Gemini API to generate the conversations.json file needed by the frontend.
 
 1. Navigate to the backend folder:
 
@@ -30,13 +30,13 @@ There are two main parts to this project: the Backend (for generating data) and 
 
     pip install -r requirements.txt
 
-    # (Note: You may need to create a requirements.txt file by running pip freeze > requirements.txt)
+(Note: You may need to create a requirements.txt file by running pip freeze > requirements.txt)
 
 4. Run the generation script:
 
     python generate_log.py
 
-# This will create/update the conversations.json file in the ../elyx-visualizer/public/ directory. This may take a few minutes to complete.
+This will create/update the conversations.json file in the ../elyx-visualizer/public/ directory. This may take a few minutes to complete.
 
 # Part 2: Frontend - Visualization App
 
@@ -55,4 +55,5 @@ This is the React web application that displays the generated data.
     npm run dev
 
 4. View the application:
-# Open your web browser and go to the local URL provided (usually http://localhost:5173).
+
+Open your web browser and go to the local URL provided (usually http://localhost:5173).
